@@ -237,6 +237,42 @@
   #printReport .seasonMetricsPrint .chartLegend{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:5px 8px!important;margin-top:7px!important;}
   #printReport .seasonMetricsPrint .legendItem{font-size:7px!important;display:flex!important;justify-content:space-between!important;gap:6px!important;}
   #printReport .seasonMetricsPrint .leaderboardDrop{padding:6px!important;background:#f8f9fb!important;}
+  #printReport .seasonMetricsPrint .seasonVisuals{display:block!important;width:100%!important;}
+  #printReport .seasonMetricsPrint .seasonChartBlock{display:block!important;width:100%!important;border:1px solid #dfe3e8!important;border-radius:7px!important;padding:7px!important;margin:0 0 7px!important;background:#fff!important;break-inside:avoid!important;}
+  #printReport .seasonMetricsPrint .seasonChartHead{display:flex!important;align-items:flex-end!important;justify-content:space-between!important;gap:8px!important;margin:0 0 5px!important;}
+  #printReport .seasonMetricsPrint .seasonChartHead h4{font-size:9px!important;margin:0!important;color:#171719!important;text-transform:none!important;letter-spacing:0!important;}
+  #printReport .seasonMetricsPrint .seasonChartHead span{font-size:7px!important;color:#676d75!important;font-weight:700!important;}
+  #printReport .seasonMetricsPrint .seasonChart{display:block!important;width:100%!important;min-height:0!important;overflow:visible!important;}
+  #printReport .seasonMetricsPrint .seasonChart svg{display:block!important;width:100%!important;height:auto!important;max-height:52mm!important;}
+  #printReport .seasonMetricsPrint .chartGridLine{stroke:#e5e8ec!important;stroke-width:1!important;}
+  #printReport .seasonMetricsPrint .chartAxisLine{stroke:#aeb5bf!important;stroke-width:1.2!important;}
+  #printReport .seasonMetricsPrint .chartAxisText{fill:#707781!important;font-size:10px!important;font-weight:700!important;}
+  #printReport .seasonMetricsPrint .chartEventText{fill:#515862!important;font-size:9px!important;font-weight:700!important;}
+  #printReport .seasonMetricsPrint .chartLineGood{fill:none!important;stroke:#16884a!important;stroke-width:3!important;}
+  #printReport .seasonMetricsPrint .chartLineComplete{fill:none!important;stroke:#c8102e!important;stroke-width:2.5!important;stroke-dasharray:7 5!important;}
+  #printReport .seasonMetricsPrint .chartDotGood{fill:#16884a!important;stroke:#fff!important;stroke-width:2!important;}
+  #printReport .seasonMetricsPrint .chartDotComplete{fill:#c8102e!important;stroke:#fff!important;stroke-width:2!important;}
+  #printReport .seasonMetricsPrint .chartAverageLine{stroke:#8b0d1a!important;stroke-width:1.3!important;stroke-dasharray:4 4!important;}
+  #printReport .seasonMetricsPrint .chartScatterDot{stroke:#fff!important;stroke-width:2!important;opacity:.9!important;}
+  #printReport .seasonMetricsPrint .chartScatterLabel{fill:#272b31!important;font-size:9px!important;font-weight:800!important;}
+  #printReport .seasonMetricsPrint .chartLegendInline{display:flex!important;justify-content:flex-end!important;gap:10px!important;margin-top:3px!important;font-size:7px!important;color:#676d75!important;}
+  #printReport .seasonMetricsPrint .chartLineForecast{fill:none!important;stroke:#2357c6!important;stroke-width:2.5!important;stroke-dasharray:5 5!important;}
+  #printReport .seasonMetricsPrint .chartDotForecast{fill:#2357c6!important;stroke:#fff!important;stroke-width:2!important;}
+  #printReport .seasonMetricsPrint .trendSummary{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:5px!important;margin-top:5px!important;}
+  #printReport .seasonMetricsPrint .trendStat{padding:5px!important;border:1px solid #dfe3e8!important;border-radius:5px!important;background:#f7f8fa!important;}
+  #printReport .seasonMetricsPrint .trendStat span{display:block!important;font-size:6px!important;color:#676d75!important;text-transform:uppercase!important;font-weight:900!important;}
+  #printReport .seasonMetricsPrint .trendStat b{display:block!important;margin-top:2px!important;font-size:8px!important;color:#171719!important;}
+  #printReport .seasonMetricsPrint .trendHistory{margin-top:5px!important;border:1px solid #dfe3e8!important;border-radius:5px!important;overflow:hidden!important;}
+  #printReport .seasonMetricsPrint .trendHistory table{min-width:0!important;width:100%!important;font-size:6.5px!important;}
+  #printReport .seasonMetricsPrint .trendNote{margin:4px 0 0!important;font-size:6.5px!important;color:#676d75!important;}
+  #printReport .seasonMetricsPrint .seasonInsights{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:5px!important;}
+  #printReport .seasonMetricsPrint .detailsPanel summary{display:flex!important;justify-content:space-between!important;gap:8px!important;font-size:10px!important;margin-bottom:7px!important;}
+  #printReport .seasonMetricsPrint .detailsPanel summary small{font-size:7px!important;color:#676d75!important;}
+  #printReport .seasonMetricsPrint .detailMiniChart{display:grid!important;gap:4px!important;padding:6px!important;margin:0 0 6px!important;background:#f7f8fa!important;border:1px solid #dfe3e8!important;border-radius:6px!important;}
+  #printReport .seasonMetricsPrint .detailBarRow{display:grid!important;grid-template-columns:44px minmax(0,1fr) 38px!important;gap:5px!important;align-items:center!important;font-size:7px!important;}
+  #printReport .seasonMetricsPrint .detailBarTrack{display:block!important;height:5px!important;background:#e8ebef!important;border-radius:99px!important;overflow:hidden!important;}
+  #printReport .seasonMetricsPrint .detailBarFill{display:block!important;height:100%!important;background:#16884a!important;}
+  #printReport .seasonMetricsPrint .detailBarFill.warning{background:#c8102e!important;}
   #printReport .splitTooltip{display:none!important;}
   #printReport .timeWithSplits{min-width:0!important;padding:0!important;border-bottom:0!important;cursor:default!important;}
 }
@@ -1063,6 +1099,256 @@
     display:grid;
     gap:10px;
   }
+  .highlightList.seasonInsights{
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:8px;
+  }
+  .seasonInsights .highlightItem{
+    min-width:0;
+    padding:10px;
+  }
+  .seasonVisuals{
+    display:grid;
+    gap:14px;
+  }
+  .seasonChartBlock{
+    min-width:0;
+    padding:12px;
+    background:#fff;
+    border:1px solid var(--line);
+    border-radius:8px;
+  }
+  .seasonChartHead{
+    display:flex;
+    align-items:flex-end;
+    justify-content:space-between;
+    gap:12px;
+    margin-bottom:8px;
+  }
+  .seasonChartHead h4{
+    margin:0;
+    color:var(--ink);
+    font-size:13px;
+    letter-spacing:0;
+    text-transform:none;
+  }
+  .seasonChartHead span{
+    color:var(--muted);
+    font-size:11px;
+    font-weight:700;
+  }
+  .trendControls{
+    display:flex;
+    align-items:flex-end;
+    justify-content:flex-end;
+    gap:8px;
+    flex-wrap:wrap;
+  }
+  .trendControls label{
+    min-width:190px;
+    margin:0;
+    color:var(--muted);
+    font-size:10px;
+    text-transform:uppercase;
+  }
+  .trendControls select{
+    min-width:190px;
+    margin-top:4px;
+    padding:7px 30px 7px 9px;
+    font-size:12px;
+  }
+  .seasonChart{
+    position:relative;
+    width:100%;
+    min-height:230px;
+    overflow:hidden;
+  }
+  .seasonChart svg{
+    display:block;
+    width:100%;
+    height:auto;
+  }
+  #seasonScatterChart{
+    width:100%;
+    max-width:1040px;
+    margin-right:auto;
+    margin-left:auto;
+  }
+  .chartGridLine{stroke:#e5e8ec;stroke-width:1}
+  .chartAxisLine{stroke:#aeb5bf;stroke-width:1.2}
+  .chartAxisText{fill:#707781;font-size:10px;font-weight:700}
+  .chartEventText{fill:#515862;font-size:9px;font-weight:700}
+  .chartLineGood{fill:none;stroke:#16884a;stroke-width:3;stroke-linecap:round;stroke-linejoin:round}
+  .chartLineComplete{fill:none;stroke:#c8102e;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:7 5}
+  .chartLineForecast{fill:none;stroke:#2357c6;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:5 5}
+  .trendHitLine{fill:none;stroke:transparent;stroke-width:18;pointer-events:stroke;cursor:pointer;outline:none}
+  .trendPoint{cursor:pointer;outline:none}
+  .trendPoint:focus .chartDotGood{stroke:#171719;stroke-width:3}
+  .chartDotGood{fill:#16884a;stroke:#fff;stroke-width:2}
+  .chartDotComplete{fill:#c8102e;stroke:#fff;stroke-width:2}
+  .chartDotForecast{fill:#2357c6;stroke:#fff;stroke-width:2}
+  .chartAverageLine{stroke:#8b0d1a;stroke-width:1.3;stroke-dasharray:4 4;opacity:.65}
+  .chartScatterDot{stroke:#fff;stroke-width:2;opacity:.88}
+  .chartScatterDot.selected{stroke:#171719;stroke-width:3;opacity:1}
+  .scatterPoint{cursor:pointer;outline:none}
+  .scatterPoint:focus .chartScatterDot{stroke:#171719;stroke-width:3;opacity:1}
+  .scatterTooltip{
+    position:absolute;
+    z-index:12;
+    width:max-content;
+    max-width:220px;
+    padding:9px 10px;
+    pointer-events:none;
+    opacity:0;
+    transform:translateY(3px);
+    color:#fff;
+    background:#171719;
+    border:1px solid #353941;
+    border-radius:7px;
+    box-shadow:0 8px 22px rgba(0,0,0,.22);
+    transition:opacity .12s ease,transform .12s ease;
+  }
+  .scatterTooltip.visible{opacity:1;transform:translateY(0)}
+  .scatterTooltip strong{display:block;margin-bottom:5px;font-size:12px}
+  .scatterTooltip span{display:flex;justify-content:space-between;gap:14px;font-size:10px;line-height:1.45}
+  .scatterTooltip b{color:#d7dbe1;font-weight:700}
+  .trendTooltip{
+    position:absolute;
+    z-index:13;
+    width:max-content;
+    max-width:250px;
+    padding:9px 10px;
+    pointer-events:none;
+    opacity:0;
+    transform:translateY(3px);
+    color:#fff;
+    background:#171719;
+    border:1px solid #353941;
+    border-radius:7px;
+    box-shadow:0 8px 22px rgba(0,0,0,.22);
+    transition:opacity .12s ease,transform .12s ease;
+  }
+  .trendTooltip.visible{opacity:1;transform:translateY(0)}
+  .trendTooltip strong{display:block;margin-bottom:5px;font-size:12px}
+  .trendTooltip span{display:flex;justify-content:space-between;gap:14px;font-size:10px;line-height:1.5}
+  .trendTooltip b{color:#d7dbe1;font-weight:700}
+  .chartScatterLabel{fill:#272b31;font-size:9px;font-weight:800;paint-order:stroke;stroke:#fff;stroke-width:3px;stroke-linejoin:round}
+  .chartLegendInline{
+    display:flex;
+    align-items:center;
+    justify-content:flex-end;
+    gap:14px;
+    margin-top:5px;
+    color:var(--muted);
+    font-size:10px;
+    font-weight:800;
+  }
+  .chartLegendInline span{display:inline-flex;align-items:center;gap:5px}
+  .chartLegendInline i{width:16px;height:3px;background:#16884a;border-radius:3px}
+  .chartLegendInline i.dashed{height:0;background:none;border-top:2px dashed #c8102e;border-radius:0}
+  .chartLegendInline i.forecast{height:0;background:none;border-top:2px dashed #2357c6;border-radius:0}
+  .chartLegendInline i.dotA,.chartLegendInline i.dotB,.chartLegendInline i.dotC{width:9px;height:9px;border-radius:50%}
+  .chartLegendInline i.dotA{background:#c8102e}
+  .chartLegendInline i.dotB{background:#2357c6}
+  .chartLegendInline i.dotC{background:#138a43}
+  .trendSummary{
+    display:grid;
+    grid-template-columns:repeat(4,minmax(0,1fr));
+    gap:8px;
+    margin-top:8px;
+  }
+  .trendStat{
+    min-width:0;
+    padding:8px 10px;
+    background:var(--soft);
+    border:1px solid var(--line);
+    border-radius:8px;
+  }
+  .trendStat span{
+    display:block;
+    color:var(--muted);
+    font-size:9px;
+    font-weight:900;
+    text-transform:uppercase;
+  }
+  .trendStat b{
+    display:block;
+    margin-top:3px;
+    color:var(--ink);
+    font-size:13px;
+  }
+  .trendStat.good b{color:#11733c}
+  .trendStat.warning b{color:#a51a1a}
+  .trendNote{
+    margin:7px 0 0;
+    color:var(--muted);
+    font-size:10px;
+    line-height:1.35;
+  }
+  .trendHistory{
+    margin-top:8px;
+    overflow:hidden;
+    border:1px solid var(--line);
+    border-radius:7px;
+  }
+  .trendHistory table{min-width:0;font-size:10px}
+  .trendHistory th,.trendHistory td{padding:5px 7px}
+  .detailSummary{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+  }
+  .detailSummary small{
+    color:var(--muted);
+    font-size:11px;
+    font-weight:700;
+  }
+  .detailMiniChart{
+    display:grid;
+    gap:7px;
+    margin:2px 0 12px;
+    padding:10px;
+    background:var(--soft);
+    border:1px solid var(--line);
+    border-radius:8px;
+  }
+  .detailBarRow{
+    display:grid;
+    grid-template-columns:72px minmax(0,1fr) 54px;
+    gap:8px;
+    align-items:center;
+    color:#303640;
+    font-size:11px;
+    font-weight:800;
+  }
+  .detailBarTrack{
+    height:9px;
+    overflow:hidden;
+    background:#e8ebef;
+    border-radius:999px;
+  }
+  .detailBarFill{display:block;height:100%;background:#16884a;border-radius:999px}
+  .detailBarFill.warning{background:#c8102e}
+  .rateCell{min-width:110px}
+  .rateCell b{display:block;font-size:11px}
+  .rateTrack{height:4px;margin-top:4px;background:#eceff2;border-radius:99px;overflow:hidden}
+  .rateTrack i{display:block;height:100%;background:#16884a;border-radius:99px}
+  .rateTrack.badRate i{background:#c8102e}
+  .seasonMetricEventRow{cursor:pointer}
+  .seasonMetricEventRow:hover td,.seasonMetricEventRow:focus td{background:#f4f6f9}
+  .seasonMetricEventRow td:first-child::after{content:'+';float:right;color:var(--slb);font-weight:900}
+  .seasonMetricEventDrop>td{padding:0!important;background:#f7f8fa!important}
+  .seasonMetricEventDrop .leaderboardDrop{padding:9px}
+  .seasonMetricEventDrop table{min-width:820px!important;table-layout:fixed}
+  .seasonMetricEventDrop th,.seasonMetricEventDrop td{white-space:normal!important;overflow-wrap:anywhere}
+  .metricDetailAthlete{width:24%}
+  .metricDetailGroup{width:16%}
+  .metricDetailEvent{width:18%}
+  .metricDetailDate{width:12%}
+  .metricDetailReference{width:10%}
+  .metricDetailFinal{width:10%}
+  .metricDetailDiff{width:10%}
   .highlightItem{
     padding:12px;
     background:#fff;
@@ -1430,6 +1716,10 @@
     color:#13783c;
     font-weight:900;
   }
+  .relayNoEstimate{
+    color:#8a5a00;
+    font-weight:900;
+  }
   .athleteDrillPanel{
     margin-top:10px;
     background:#fff;
@@ -1637,6 +1927,12 @@
     }
     .athletePick input[type=checkbox]{justify-self:start}
     .competition-header-inner{align-items:flex-start}
+    .highlightList.seasonInsights{grid-template-columns:1fr 1fr}
+    .seasonChartHead,.detailSummary{align-items:flex-start;flex-direction:column}
+    .trendControls{width:100%;justify-content:flex-start}
+    .trendControls label,.trendControls select{min-width:0;width:100%}
+    .trendSummary{grid-template-columns:1fr 1fr}
+    .seasonChart{min-height:180px}
   }
 
   @media(max-width:460px){
@@ -1648,6 +1944,8 @@
       grid-template-columns:1fr;
     }
     .titleBlock{align-items:flex-start}
+    .highlightList.seasonInsights{grid-template-columns:1fr}
+    .trendSummary{grid-template-columns:1fr}
     .actions button,
     .tabs button{
       min-height:36px;
@@ -1655,6 +1953,293 @@
     }
   }
 }
+</style>
+<style id="publicationPrintStyles">
+@media print{
+  @page{size:A4 landscape;margin:5mm}
+  html,body{width:auto!important;margin:0!important;background:#fff!important;color:#171719!important}
+  body{-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+  .app{display:none!important}
+  #printReport{
+    display:block!important;
+    width:100%!important;
+    max-width:287mm!important;
+    margin:0 auto!important;
+    padding:0!important;
+    overflow:visible!important;
+    background:#fff!important;
+    color:#171719!important;
+    font-family:Arial,Helvetica,sans-serif!important;
+    font-size:9px!important;
+    line-height:1.25!important;
+  }
+  #printReport *{box-sizing:border-box!important;-webkit-print-color-adjust:exact!important;print-color-adjust:exact!important}
+  #printReport .reportMasthead{
+    display:grid!important;
+    grid-template-columns:44px minmax(0,1fr) auto!important;
+    gap:10px!important;
+    align-items:center!important;
+    min-height:54px!important;
+    margin:0 0 7px!important;
+    padding:6px 10px!important;
+    border:1px solid #dfe3e8!important;
+    border-top:4px solid #c8102e!important;
+    border-radius:7px!important;
+    background:#fff!important;
+    break-inside:avoid!important;
+  }
+  #printReport .reportMastheadLogo{width:40px!important;height:40px!important;display:grid!important;place-items:center!important;overflow:hidden!important}
+  #printReport .reportMastheadLogo img{display:block!important;width:100%!important;height:100%!important;object-fit:contain!important}
+  #printReport .reportMastheadLogo span{color:#c8102e!important;font-size:14px!important;font-weight:900!important}
+  #printReport .reportMasthead h1{margin:0!important;color:#171719!important;font-size:18px!important;line-height:1!important;font-weight:900!important;letter-spacing:0!important}
+  #printReport .reportMasthead p{margin:3px 0 0!important;color:#303640!important;font-size:8px!important;line-height:1.15!important;font-weight:800!important}
+  #printReport .reportMastheadMeta{text-align:right!important;color:#676d75!important;font-size:6.5px!important;line-height:1.25!important}
+  #printReport .reportMastheadMeta b{display:block!important;color:#8b0d1a!important;font-size:7px!important;text-transform:uppercase!important}
+  #printReport .reportMastheadDetails{display:grid!important;grid-template-columns:48px minmax(0,1fr)!important;gap:1px 6px!important;margin-top:4px!important;color:#4c535d!important;font-size:6.5px!important;line-height:1.15!important}
+  #printReport .reportMastheadDetails b{color:#8b0d1a!important;font-size:6px!important;text-transform:uppercase!important}
+  #printReport .reportMastheadDetails span{min-width:0!important;overflow-wrap:anywhere!important}
+  #printReport .reportSectionTitle{display:flex!important;align-items:flex-end!important;justify-content:space-between!important;gap:12px!important;margin:0 0 8px!important;padding-bottom:6px!important;border-bottom:3px solid #c8102e!important}
+  #printReport .reportSectionTitle h2{margin:0!important;font-size:15px!important;color:#171719!important;font-weight:900!important}
+  #printReport .reportContextBar{display:flex!important;align-items:center!important;justify-content:flex-end!important;gap:5px!important;flex-wrap:wrap!important}
+  #printReport .reportContextBar span{display:inline-block!important;padding:4px 7px!important;border:1px solid #dfe3e8!important;border-radius:999px!important;background:#f7f8fa!important;color:#303640!important;font-size:7px!important;font-weight:800!important}
+  #printReport .reportSelection{display:block!important;margin-left:auto!important;padding:5px 8px!important;border:1px solid #dfe3e8!important;border-radius:6px!important;background:#f7f8fa!important;color:#303640!important;font-size:8px!important;font-weight:800!important;white-space:nowrap!important}
+  #printReport .reportFootnote{margin:9px 0 0!important;padding-top:6px!important;border-top:1px solid #dfe3e8!important;color:#676d75!important;font-size:7px!important;text-align:center!important}
+
+  #printReport .card,
+  #printReport .seasonMetricsPrint .card{
+    display:block!important;
+    width:100%!important;
+    max-width:none!important;
+    margin:0 0 6px!important;
+    padding:8px!important;
+    overflow:visible!important;
+    border:1px solid #dfe3e8!important;
+    border-radius:9px!important;
+    box-shadow:none!important;
+    background:#fff!important;
+  }
+  #printReport .cardTitle,#printReport .seasonMetricsPrint .cardTitle{display:flex!important;align-items:flex-end!important;justify-content:space-between!important;gap:10px!important;margin:0 0 9px!important}
+  #printReport h2,#printReport .seasonMetricsPrint h2{margin:0!important;font-size:17px!important;line-height:1.08!important;color:#171719!important;font-weight:900!important}
+  #printReport h3,#printReport .seasonMetricsPrint h3{margin:0!important;font-size:12px!important;line-height:1.1!important;color:#171719!important;font-weight:900!important}
+  #printReport h4,#printReport .seasonMetricsPrint h4{margin:0 0 6px!important;font-size:8px!important;color:#8b0d1a!important;font-weight:900!important;text-transform:uppercase!important;letter-spacing:.04em!important}
+  #printReport .version,#printReport .pctSmall{font-size:8px!important;color:#676d75!important;font-weight:600!important}
+
+  #printReport .competition-header{display:block!important;margin:0 0 8px!important;padding:0 0 9px!important;border-bottom:4px solid #c8102e!important;text-align:left!important}
+  #printReport .competition-header-inner{display:flex!important;align-items:center!important;justify-content:flex-start!important;gap:12px!important}
+  #printReport .reportLogo{width:52px!important;height:52px!important;flex:0 0 52px!important;border:1px solid #dfe3e8!important;border-radius:7px!important;background:#fff!important;display:grid!important;place-items:center!important;overflow:hidden!important}
+  #printReport .reportLogo img{display:block!important;width:100%!important;height:100%!important;object-fit:contain!important;padding:3px!important}
+  #printReport .competition-header h2{font-size:18px!important}
+  #printReport .meta{display:grid!important;grid-template-columns:72px minmax(0,1fr)!important;gap:4px 9px!important;margin:0!important;font-size:8px!important}
+  #printReport .meta b{color:#8b0d1a!important;font-size:7.5px!important;text-transform:uppercase!important;font-weight:900!important}
+  #printReport .meta span{min-width:0!important;color:#303640!important;font-size:8.5px!important;white-space:normal!important;overflow-wrap:anywhere!important}
+
+  #printReport .table-wrap,#printReport .seasonMetricsPrint .table-wrap{width:100%!important;overflow:visible!important;border:1px solid #dfe3e8!important;border-radius:7px!important;background:#fff!important}
+  #printReport table,#printReport .seasonMetricsPrint table{width:100%!important;min-width:0!important;max-width:none!important;table-layout:fixed!important;border-collapse:separate!important;border-spacing:0!important;background:#fff!important;font-size:7px!important;line-height:1.05!important}
+  #printReport thead{display:table-header-group!important}
+  #printReport tr{break-inside:avoid!important}
+  #printReport th,#printReport .seasonMetricsPrint th{position:static!important;padding:3px!important;border:0!important;border-right:1px solid #303238!important;background:#171719!important;color:#fff!important;font-size:6.7px!important;line-height:1.05!important;font-weight:900!important;text-align:center!important;text-transform:uppercase!important;letter-spacing:.03em!important;white-space:normal!important}
+  #printReport td,#printReport .seasonMetricsPrint td{padding:2.5px 3px!important;border:0!important;border-right:1px solid #dfe3e8!important;border-bottom:1px solid #dfe3e8!important;color:#252930!important;font-size:7px!important;line-height:1.05!important;text-align:center!important;white-space:normal!important;overflow:visible!important;text-overflow:clip!important;overflow-wrap:anywhere!important}
+  #printReport th:last-child,#printReport td:last-child{border-right:0!important}
+  #printReport td.name{font-weight:800!important;text-align:left!important}
+  #printReport td.obs{text-align:left!important;font-size:7px!important}
+  #printReport .resultGroupRow td{padding:5px!important;background:#171719!important;color:#fff!important;text-align:left!important;font-size:8px!important;font-weight:900!important}
+  #printReport .genderGroupRow td{padding:4px 5px!important;background:#fff0f2!important;color:#6f0d18!important;text-align:left!important;font-size:7.5px!important;font-weight:900!important;text-transform:uppercase!important}
+  #printReport .good{background:#dff6e8!important;font-weight:900!important}
+  #printReport .bad{background:#ffe2dd!important;font-weight:900!important}
+  #printReport .neutral{background:#f6f7f9!important}
+  #printReport .rankGold{background:#ffd84d!important;color:#111!important;font-weight:900!important}
+  #printReport .rankSilver{background:#d5d9df!important;color:#111!important;font-weight:900!important}
+  #printReport .rankBronze{background:#c77b38!important;color:#fff!important;font-weight:900!important}
+  #printReport .results-col-rank{width:6%!important}
+  #printReport .results-col-athlete{width:18%!important}
+  #printReport .results-col-esc{width:5%!important}
+  #printReport .results-col-event{width:7%!important}
+  #printReport .results-col-time{width:9%!important}
+  #printReport .results-col-diff{width:8%!important}
+  #printReport .results-col-pct{width:6%!important}
+  #printReport .results-col-obs{width:23%!important}
+
+  #printReport .summary,#printReport .seasonSummary{display:grid!important;grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:7px!important;margin:0 0 9px!important}
+  #printReport.resultsPublication .summary{grid-template-columns:repeat(4,minmax(0,1fr))!important}
+  #printReport .metric,#printReport .seasonMetricsPrint .metric{min-height:48px!important;padding:8px!important;border:1px solid #dfe3e8!important;border-left:4px solid #c8102e!important;border-radius:7px!important;background:#fff!important}
+  #printReport .metric .label{color:#676d75!important;font-size:7px!important;font-weight:900!important;text-transform:uppercase!important;letter-spacing:.04em!important}
+  #printReport .metric .value{margin-top:4px!important;color:#171719!important;font-size:18px!important;line-height:1!important;font-weight:900!important}
+
+  #printReport .metricsPanel{display:block!important;break-before:auto!important;margin-top:0!important}
+  #printReport .metricsCharts{display:grid!important;grid-template-columns:1.1fr 1fr 1fr!important;gap:8px!important;margin:0 0 9px!important}
+  #printReport .chartCard,#printReport .seasonMetricsPrint .chartCard{min-width:0!important;padding:9px!important;border:1px solid #dfe3e8!important;border-radius:7px!important;background:#fff!important;break-inside:avoid!important}
+  #printReport .chartTop{display:flex!important;align-items:flex-start!important;justify-content:space-between!important;gap:7px!important;margin-bottom:7px!important}
+  #printReport .chartTop h4{margin:0!important}
+  #printReport .chartTop strong{color:#138a43!important;font-size:16px!important;font-weight:900!important}
+  #printReport .chartSub{display:block!important;margin-top:2px!important;color:#676d75!important;font-size:7px!important;font-weight:700!important}
+  #printReport .stackBar{display:flex!important;width:100%!important;height:12px!important;overflow:hidden!important;border:1px solid #d9dfe7!important;border-radius:999px!important;background:#eef1f5!important}
+  #printReport .stackSeg{display:block!important;height:100%!important}
+  #printReport .segGood{background:#14964b!important}
+  #printReport .segBad{background:#c32929!important}
+  #printReport .segEqual{background:#8c96a3!important}
+  #printReport .segPending{background:#d8dde5!important}
+  #printReport .chartLegend{display:grid!important;grid-template-columns:repeat(2,minmax(0,1fr))!important;gap:4px 8px!important;margin-top:7px!important;font-size:7px!important}
+  #printReport .legendItem{display:flex!important;align-items:center!important;justify-content:space-between!important;gap:5px!important}
+  #printReport .legendItem span:first-child{display:flex!important;align-items:center!important;gap:4px!important}
+  #printReport .legendDot{display:inline-block!important;width:7px!important;height:7px!important;border-radius:50%!important}
+  #printReport .chartRows{display:grid!important;gap:6px!important}
+  #printReport .chartRow{display:grid!important;grid-template-columns:58px minmax(0,1fr) 36px!important;gap:5px!important;align-items:center!important;font-size:7px!important}
+  #printReport .chartRow em{color:#138a43!important;font-style:normal!important;font-weight:900!important;text-align:right!important}
+  #printReport .metricsGrid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr))!important;gap:8px!important}
+  #printReport .metricsBlock{padding:8px!important;border:1px solid #dfe3e8!important;border-radius:7px!important;background:#fff!important;break-inside:avoid!important}
+  #printReport .metricsBlock h4{margin:0 0 6px!important}
+  #printReport .metricsTable th,#printReport .metricsTable td{padding:3.5px!important;font-size:7px!important}
+
+  #printReport .seasonMetricsPrint{display:block!important;width:100%!important;max-width:none!important;margin:0!important;padding:0!important;overflow:visible!important;background:#fff!important}
+  #printReport .seasonMetricsPrint .analyticsGrid{display:block!important;width:100%!important;margin:0!important}
+  #printReport .seasonMetricsPrint .analyticsPanel{width:100%!important;min-width:0!important}
+  #printReport .seasonMetricsPrint .seasonVisuals{display:block!important;width:100%!important}
+  #printReport .seasonMetricsPrint .seasonChartBlock{display:block!important;width:100%!important;margin:0 0 9px!important;padding:10px!important;border:1px solid #dfe3e8!important;border-radius:7px!important;background:#fff!important;break-inside:avoid!important}
+  #printReport .seasonMetricsPrint .seasonChartHead{display:flex!important;align-items:flex-end!important;justify-content:space-between!important;gap:8px!important;margin:0 0 6px!important}
+  #printReport .seasonMetricsPrint .seasonChartHead h4{margin:0!important;color:#171719!important;font-size:10px!important;text-transform:none!important;letter-spacing:0!important}
+  #printReport .seasonMetricsPrint .seasonChartHead span{color:#676d75!important;font-size:7.5px!important;font-weight:700!important}
+  #printReport .seasonMetricsPrint .seasonChart{display:block!important;width:100%!important;min-height:0!important;overflow:visible!important}
+  #printReport .seasonMetricsPrint .seasonChart svg{display:block!important;width:100%!important;height:auto!important;max-height:64mm!important}
+  #printReport .chartGridLine{stroke:#e5e8ec!important;stroke-width:1!important}
+  #printReport .chartAxisLine{stroke:#aeb5bf!important;stroke-width:1.2!important}
+  #printReport .chartAxisText{fill:#707781!important;font-size:10px!important;font-weight:700!important}
+  #printReport .chartEventText{fill:#515862!important;font-size:9px!important;font-weight:700!important}
+  #printReport .chartLineGood{fill:none!important;stroke:#16884a!important;stroke-width:3!important}
+  #printReport .chartLineComplete{fill:none!important;stroke:#c8102e!important;stroke-width:2.5!important;stroke-dasharray:7 5!important}
+  #printReport .chartLineForecast{fill:none!important;stroke:#2357c6!important;stroke-width:2.5!important;stroke-dasharray:5 5!important}
+  #printReport .chartDotGood{fill:#16884a!important;stroke:#fff!important;stroke-width:2!important}
+  #printReport .chartDotComplete{fill:#c8102e!important;stroke:#fff!important;stroke-width:2!important}
+  #printReport .chartDotForecast{fill:#2357c6!important;stroke:#fff!important;stroke-width:2!important}
+  #printReport .chartAverageLine{stroke:#8b0d1a!important;stroke-width:1.3!important;stroke-dasharray:4 4!important}
+  #printReport .chartScatterDot{stroke:#fff!important;stroke-width:2!important;opacity:.9!important}
+  #printReport .chartScatterLabel{fill:#272b31!important;font-size:9px!important;font-weight:800!important}
+  #printReport .chartLegendInline{display:flex!important;align-items:center!important;justify-content:flex-end!important;gap:11px!important;margin-top:4px!important;color:#676d75!important;font-size:7px!important;font-weight:800!important}
+  #printReport .chartLegendInline span{display:inline-flex!important;align-items:center!important;gap:4px!important}
+  #printReport .chartLegendInline i{display:inline-block!important;width:13px!important;height:3px!important;background:#16884a!important}
+  #printReport .chartLegendInline i.dashed{height:0!important;background:none!important;border-top:2px dashed #c8102e!important}
+  #printReport .chartLegendInline i.forecast{height:0!important;background:none!important;border-top:2px dashed #2357c6!important}
+  #printReport .chartLegendInline i.dotA,#printReport .chartLegendInline i.dotB,#printReport .chartLegendInline i.dotC{width:8px!important;height:8px!important;border-radius:50%!important}
+  #printReport .chartLegendInline i.dotA{background:#c8102e!important}
+  #printReport .chartLegendInline i.dotB{background:#2357c6!important}
+  #printReport .chartLegendInline i.dotC{background:#138a43!important}
+  #printReport .trendSummary{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:6px!important;margin-top:6px!important}
+  #printReport .trendStat{padding:6px!important;border:1px solid #dfe3e8!important;border-radius:6px!important;background:#f7f8fa!important}
+  #printReport .trendStat span{display:block!important;color:#676d75!important;font-size:6px!important;font-weight:900!important;text-transform:uppercase!important}
+  #printReport .trendStat b{display:block!important;margin-top:2px!important;color:#171719!important;font-size:9px!important}
+  #printReport .trendHistory{margin-top:6px!important;overflow:hidden!important;border:1px solid #dfe3e8!important;border-radius:6px!important}
+  #printReport .trendHistory table{font-size:7px!important}
+  #printReport .trendNote{margin:5px 0 0!important;color:#676d75!important;font-size:7px!important}
+  #printReport .seasonInsights{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:6px!important}
+  #printReport .highlightItem{padding:7px!important;border:1px solid #dfe3e8!important;border-left:4px solid #17944a!important;border-radius:7px!important;background:#fff!important;break-inside:avoid!important}
+  #printReport .highlightItem b{display:block!important;color:#171719!important;font-size:8px!important}
+  #printReport .highlightItem span{display:block!important;margin-top:2px!important;color:#676d75!important;font-size:7px!important}
+  #printReport .detailMiniChart{display:grid!important;gap:5px!important;margin:0 0 7px!important;padding:7px!important;border:1px solid #dfe3e8!important;border-radius:6px!important;background:#f7f8fa!important}
+  #printReport .detailBarRow{display:grid!important;grid-template-columns:60px minmax(0,1fr) 42px!important;gap:6px!important;align-items:center!important;font-size:7px!important}
+  #printReport .detailBarTrack{display:block!important;height:7px!important;overflow:hidden!important;border-radius:99px!important;background:#e8ebef!important}
+  #printReport .detailBarFill{display:block!important;height:100%!important;background:#16884a!important}
+  #printReport .detailBarFill.warning{background:#c8102e!important}
+  #printReport .miniStats{display:grid!important;grid-template-columns:repeat(4,minmax(0,1fr))!important;gap:6px!important;margin:0 0 7px!important}
+  #printReport .miniStat{padding:6px!important;border:1px solid #dfe3e8!important;border-radius:6px!important;background:#fff!important}
+  #printReport .miniStat span{display:block!important;color:#676d75!important;font-size:6px!important;text-transform:uppercase!important;font-weight:900!important}
+  #printReport .miniStat b{display:block!important;margin-top:2px!important;color:#171719!important;font-size:9px!important}
+  #printReport .detailsPanel{break-before:auto!important}
+  #printReport .detailsPanel summary{display:flex!important;justify-content:space-between!important;gap:8px!important;margin-bottom:8px!important;color:#8b0d1a!important;font-size:10px!important;font-weight:900!important}
+  #printReport .metricDetailAthlete{width:24%!important}
+  #printReport .metricDetailGroup{width:16%!important}
+  #printReport .metricDetailEvent{width:18%!important}
+  #printReport .metricDetailDate{width:12%!important}
+  #printReport .metricDetailReference{width:10%!important}
+  #printReport .metricDetailFinal{width:10%!important}
+  #printReport .metricDetailDiff{width:10%!important}
+  #printReport .relayOptionTooltip,#printReport .splitTooltip{display:none!important}
+  #printReport .timeWithSplits{padding:0!important;border:0!important;cursor:default!important}
+  #printReport .noPrint,#printReport .printOnly,#printReport button,#printReport input[type=file],#printReport .hidden{display:none!important}
+}
+</style>
+<style id="seasonWorkspaceStyles">
+  .seasonHeaderActions{display:flex;align-items:flex-end;gap:8px}
+  .comparisonControls label{display:grid;gap:4px;color:#424750;font-size:10px;font-weight:900;text-transform:uppercase}
+  .comparisonControls select{width:100%;height:36px;padding:0 10px;border:1px solid #cbd3dd;border-radius:6px;background:#fff;color:#171719;font:700 12px/1 inherit}
+  .seasonSummary{grid-template-columns:repeat(5,minmax(0,1fr))!important;gap:10px!important}
+  .seasonSummary .metric{min-width:0;padding:10px}
+  .seasonSummary .metric .label{font-size:9px}
+  .seasonSummary .metric .value{font-size:20px;white-space:nowrap}
+  .compactButton{height:36px;padding:0 13px}
+  .comparisonControls{display:grid;grid-template-columns:repeat(4,minmax(130px,1fr)) minmax(180px,1.25fr);gap:8px;margin:0 0 10px}
+  .comparisonChart{min-height:250px}
+  .comparisonEmpty{padding:28px;text-align:center;color:#676d75}
+  .comparisonLegend{display:flex;flex-wrap:wrap;justify-content:center;gap:14px;margin-top:5px;color:#565c65;font-size:10px;font-weight:800}
+  .comparisonLegend i{display:inline-block;width:16px;height:3px;margin-right:5px;vertical-align:middle}
+  .chartForecastRange{stroke:#2357c6;stroke-width:2;opacity:.55}
+  .chartComparisonLine{fill:none;stroke-width:2.5;stroke-linecap:round;stroke-linejoin:round}
+  .chartComparisonExpected{fill:none;stroke-width:2;stroke-dasharray:6 5;stroke-linecap:round;stroke-linejoin:round;opacity:.7}
+  .chartComparisonDot{stroke:#fff;stroke-width:1.5}
+  .chartComparisonExpectedDot{fill:#fff;stroke-width:2}
+  .comparisonForecastRange{stroke-width:2;opacity:.45}
+  .comparisonHitLine{fill:none;stroke:transparent;stroke-width:16;pointer-events:stroke;cursor:help;outline:none}
+  .comparisonPoint{cursor:help;outline:none}
+  .comparisonPoint:focus circle{stroke:#171719;stroke-width:3}
+  .comparisonLegend i.modeSolid{background:#50555d}
+  .comparisonLegend i.modeExpected{height:0;background:none;border-top:2px dashed #50555d}
+  @media(max-width:1100px){.comparisonControls{grid-template-columns:repeat(2,minmax(130px,1fr))}}
+  @media(max-width:760px){.seasonSummary{grid-template-columns:repeat(5,minmax(170px,1fr))!important;overflow-x:auto;padding-bottom:4px}.seasonHeaderActions{width:100%;align-items:stretch;flex-direction:column}.comparisonControls{grid-template-columns:1fr 1fr}}
+  @media print{
+    #printReport .seasonHeaderActions,#printReport .comparisonControls{display:none!important}
+    #printReport .comparisonChart svg{max-height:56mm!important}
+  }
+</style>
+<style id="databaseWorkspaceStyles">
+  .databaseWorkspace{display:flex;flex-direction:column;gap:12px}
+  .databaseWorkspace>.cardTitle{margin-bottom:0}
+  .databaseSummary{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}
+  .databaseSummaryItem{min-width:0;padding:10px 11px;border:1px solid var(--line);border-radius:7px;background:#fff}
+  .databaseSummaryItem span{display:block;color:var(--muted);font-size:9px;font-weight:900;letter-spacing:.05em;text-transform:uppercase}
+  .databaseSummaryItem b{display:block;margin-top:4px;color:#171719;font-size:20px;line-height:1;font-weight:900}
+  .databaseSummaryItem.archived b{color:#747b85}
+  .databaseToolbar{display:grid;grid-template-columns:minmax(220px,1.5fr) repeat(4,minmax(125px,.75fr));gap:8px;align-items:end;padding:10px;border:1px solid var(--line);border-radius:8px;background:#f7f8fa}
+  .databaseToolbar label{margin:0}
+  .databaseToolbar input,.databaseToolbar select{min-height:36px;background:#fff}
+  .databaseTableWrap{overflow:auto;border:1px solid var(--line);border-radius:8px;background:#fff}
+  .databaseTable{width:100%;min-width:860px;table-layout:fixed;border-collapse:separate;border-spacing:0}
+  .databaseTable th{padding:8px 9px;background:#171719;color:#fff;font-size:9px;font-weight:900;letter-spacing:.05em;text-align:left;text-transform:uppercase}
+  .databaseTable th:not(:first-child),.databaseTable td:not(:first-child){text-align:center}
+  .databaseTable td{padding:8px 9px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);font-size:11px;vertical-align:middle}
+  .databaseTable tr:last-child td{border-bottom:0}
+  .databaseTable td:last-child,.databaseTable th:last-child{border-right:0}
+  .databaseTable .databaseGroupRow td{padding:7px 9px;background:#f1f3f6;color:#8b0d1a;font-size:10px;font-weight:900;text-align:left!important;text-transform:uppercase}
+  .databaseAthleteRow{cursor:pointer;transition:background .15s ease}
+  .databaseAthleteRow:hover,.databaseAthleteRow.selected{background:#fff5f6}
+  .databaseAthleteRow.archived{color:#737a84;background:#fafafa}
+  .databaseNameCell{font-weight:850;text-align:left!important}
+  .databaseNameLine{display:flex;align-items:center;gap:7px;min-width:0}
+  .databaseNameLine span:first-child{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+  .databaseIssue,.databaseState{display:inline-flex;align-items:center;min-height:19px;padding:2px 6px;border-radius:999px;font-size:8px;font-weight:900;white-space:nowrap}
+  .databaseIssue{background:#fff0cf;color:#7a4a00}
+  .databaseState{background:#eceff3;color:#5d646e}
+  .databaseGender{display:inline-grid;place-items:center;width:23px;height:23px;border-radius:50%;background:#eef1f5;font-size:9px;font-weight:900}
+  .databaseGender.female{background:#fff0f2;color:#991328}
+  .databaseActions{display:flex;align-items:center;justify-content:center;gap:5px}
+  .databaseActions button{min-height:28px;padding:5px 8px;font-size:9px}
+  .databaseEmpty{padding:28px 16px}
+  .databaseProfile{padding:13px;border:1px solid var(--line);border-top:4px solid var(--slb);border-radius:8px;background:#fff}
+  .databaseProfileHeader{display:flex;align-items:flex-start;justify-content:space-between;gap:12px;margin-bottom:11px}
+  .databaseProfileHeader h3{margin:0;font-size:17px;line-height:1.15}
+  .databaseProfileMeta{margin-top:3px;color:var(--muted);font-size:11px}
+  .databaseProfileActions{display:flex;flex-wrap:wrap;justify-content:flex-end;gap:6px}
+  .databaseProfileStats{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:8px;margin-bottom:11px}
+  .databaseProfileStat{padding:9px;border:1px solid var(--line);border-radius:7px;background:#f8f9fb}
+  .databaseProfileStat span{display:block;color:var(--muted);font-size:8px;font-weight:900;text-transform:uppercase}
+  .databaseProfileStat b{display:block;margin-top:3px;font-size:15px}
+  .databaseProfile h4{margin:12px 0 7px;color:#8b0d1a;font-size:10px;text-transform:uppercase}
+  .databaseProfileTable{width:100%;min-width:720px;border-collapse:separate;border-spacing:0;font-size:10px}
+  .databaseProfileTable th{padding:7px;background:#171719;color:#fff;font-size:8px;text-transform:uppercase}
+  .databaseProfileTable td{padding:7px;border-right:1px solid var(--line);border-bottom:1px solid var(--line);text-align:center}
+  .databaseProfileTable td:first-child{text-align:left;font-weight:850}
+  .databaseEditGrid{display:grid;grid-template-columns:minmax(220px,1.5fr) repeat(3,minmax(120px,.65fr));gap:9px;align-items:end}
+  .databaseEditGrid label{margin:0}
+  .databaseEditHint{margin:9px 0 0;color:var(--muted);font-size:10px;line-height:1.4}
+  @media(max-width:980px){.databaseToolbar{grid-template-columns:repeat(2,minmax(0,1fr))}.databaseSearch{grid-column:1/-1}.databaseProfileStats{grid-template-columns:repeat(3,minmax(0,1fr))}.databaseEditGrid{grid-template-columns:1fr 1fr}}
+  @media(max-width:680px){.databaseSummary{grid-template-columns:repeat(5,minmax(105px,1fr));overflow-x:auto;padding-bottom:3px}.databaseToolbar{grid-template-columns:1fr 1fr}.databaseProfileHeader{flex-direction:column}.databaseProfileActions{justify-content:flex-start}.databaseProfileStats{grid-template-columns:repeat(2,minmax(0,1fr))}.databaseEditGrid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
@@ -1709,9 +2294,18 @@
         <div class="actions" style="margin-bottom:12px"><button class="secondary" onclick="saveCurrentCompetition()">Guardar evento ativo</button><button class="secondary" onclick="duplicateActiveCompetition()">Duplicar evento</button><button class="secondary" onclick="exportJSON()">Exportar backup da época</button><button class="secondary" onclick="createCompetition()">+ Novo Evento</button></div>
         <div id="seasonList" class="seasonGrid"></div>
       </section>
-      <section id="databasePage" class="card">
-        <div class="cardTitle"><div><h2>Base de Dados de Atletas</h2><div class="version">Lista fixa dos atletas e respetivo escalão. Depois só tens de escolher quem vai à prova.</div></div><button class="red" onclick="addDatabaseAthlete()">+ Atleta</button></div>
+      <section id="databasePage" class="card databaseWorkspace">
+        <div class="cardTitle"><div><h2>Base de Dados de Atletas</h2><div class="version">Plantel da época, histórico competitivo e dados essenciais de cada atleta.</div></div><button class="red" onclick="addDatabaseAthlete()">+ Atleta</button></div>
+        <section id="databaseSummary" class="databaseSummary"></section>
+        <div class="databaseToolbar noPrint">
+          <label class="databaseSearch">Pesquisar<input id="databaseSearch" type="search" placeholder="Nome do atleta" oninput="renderDatabase()"></label>
+          <label>Escalão<select id="databaseEscFilter" onchange="renderDatabase()"><option value="">Todos</option><option value="A">Cadete A</option><option value="B">Cadete B</option><option value="C">Cadete C</option></select></label>
+          <label>Género<select id="databaseGenderFilter" onchange="renderDatabase()"><option value="">Todos</option><option value="F">Feminino</option><option value="M">Masculino</option></select></label>
+          <label>Estado<select id="databaseStatusFilter" onchange="renderDatabase()"><option value="active">Ativos</option><option value="archived">Arquivados</option><option value="all">Todos</option></select></label>
+          <label>Ordenar<select id="databaseSort" onchange="renderDatabase()"><option value="name">Nome</option><option value="events">Mais provas</option><option value="recent">Evento mais recente</option></select></label>
+        </div>
         <div id="databaseList"></div>
+        <section id="databaseProfile" class="databaseProfile hidden"></section>
       </section>
 
       <section id="setupPage" class="setupPage hidden card">
@@ -1740,35 +2334,63 @@
       </section>
 
       <section id="seasonMetricsPage" class="hidden">
-        <section class="card">
+        <section class="card" data-report-section="summary">
           <div class="cardTitle">
             <div><h2>Métricas da Época</h2><div class="version">Visão acumulada de todos os eventos guardados: época, equipa e análise individual.</div></div>
-            <button class="secondary" onclick="renderSeasonMetrics()">Atualizar métricas</button>
+            <div class="seasonHeaderActions noPrint"><button class="secondary" onclick="renderSeasonMetrics()">Atualizar métricas</button></div>
           </div>
           <section id="seasonMetricsSummary" class="summary seasonSummary"></section>
         </section>
 
         <section class="analyticsGrid">
-          <section class="card analyticsPanel">
-            <div class="cardTitle"><h3>Leitura rápida</h3><div class="pctSmall">O que interessa primeiro</div></div>
-            <div id="seasonTopHighlights" class="highlightList"></div>
+          <section class="card analyticsPanel" data-report-section="evolution">
+            <div class="cardTitle"><h3>Evolução e consistência</h3><div class="pctSmall">Tendência da equipa ao longo da época</div></div>
+            <div class="seasonVisuals">
+              <section class="seasonChartBlock" data-report-subsection="trend">
+                <div class="seasonChartHead">
+                  <div><h4>Tendência individual</h4><span>Tempos realizados, referência de cada evento e estimativa seguinte</span></div>
+                  <div class="trendControls noPrint">
+                    <label>Atleta<select id="seasonTrendAthleteSelect" onchange="changeSeasonTrendAthlete(this.value)"></select></label>
+                    <label>Prova<select id="seasonTrendEventSelect" onchange="changeSeasonTrendEvent()"></select></label>
+                  </div>
+                </div>
+                <div id="seasonTrendChart" class="seasonChart"></div>
+              </section>
+              <section class="seasonChartBlock" data-report-subsection="scatter">
+                <div class="seasonChartHead"><h4>Volume × consistência dos atletas</h4><span>Cada ponto é um atleta; mais acima significa maior taxa de melhoria</span></div>
+                <div id="seasonScatterChart" class="seasonChart"></div>
+              </section>
+              <div id="seasonTopHighlights" class="highlightList seasonInsights"></div>
+            </div>
           </section>
-          <section class="card analyticsPanel">
+          <section class="card analyticsPanel" data-report-section="events">
             <div class="cardTitle"><h3>Eventos</h3><div class="pctSmall">Progresso por evento da época</div></div>
             <div class="table-wrap"><table class="metricsTable seasonTable compact"><thead><tr><th>Evento</th><th>Data</th><th>Provas</th><th>Melhorias</th><th>Taxa</th><th>Sem resultado</th></tr></thead><tbody id="seasonCompetitionBody"></tbody></table></div>
           </section>
         </section>
 
+        <section class="card analyticsPanel" data-report-section="comparison">
+          <div class="cardTitle"><div><h3>Comparar atletas</h3><div class="version">Sobrepõe a evolução de até quatro atletas na mesma prova e piscina.</div></div></div>
+          <div class="comparisonControls noPrint">
+            <label>Atleta 1<select id="seasonCompareAthlete1" onchange="renderSeasonComparisonFromControls()"></select></label>
+            <label>Atleta 2<select id="seasonCompareAthlete2" onchange="renderSeasonComparisonFromControls()"></select></label>
+            <label>Atleta 3<select id="seasonCompareAthlete3" onchange="renderSeasonComparisonFromControls()"></select></label>
+            <label>Atleta 4<select id="seasonCompareAthlete4" onchange="renderSeasonComparisonFromControls()"></select></label>
+            <label>Prova<select id="seasonCompareEvent" onchange="renderSeasonComparisonFromControls()"></select></label>
+          </div>
+          <div id="seasonComparisonChart" class="seasonChart comparisonChart"></div>
+        </section>
+
         <section class="analyticsGrid">
-          <section class="card analyticsPanel">
+          <section class="card analyticsPanel" data-report-section="athletes">
             <div class="cardTitle"><h3>Atletas em foco</h3><div class="pctSmall">Melhor atleta por prova. Clica numa linha para ver os tempos.</div></div>
             <div id="seasonIndividualBody" class="leaderboardGroups"></div>
           </section>
-          <section class="card analyticsPanel">
+          <section class="card analyticsPanel" data-report-section="relays">
             <div class="cardTitle"><h3>Estafetas</h3><div class="pctSmall">Sugestão automática com os melhores tempos da época, sem repetir atletas.</div></div>
             <div id="seasonRelayBody"></div>
           </section>
-          <section class="card analyticsPanel">
+          <section class="card analyticsPanel" data-report-section="individual">
             <div class="cardTitle analyticsToolbar">
               <div><h3>Detalhe individual</h3><div class="version">Escolhe um atleta para ver a evolução prova a prova.</div></div>
               <div><label>Atleta</label><select id="seasonAthleteSelect" onchange="renderSeasonMetrics()"></select></div>
@@ -1777,16 +2399,18 @@
           </section>
         </section>
 
-        <details class="card detailsPanel">
-          <summary>Ver detalhe por grupo e por prova</summary>
+        <details class="card detailsPanel" open data-report-section="details">
+          <summary class="detailSummary"><span>Análise por grupo e por prova</span><small>Onde a equipa ganha tempo e onde existe maior margem</small></summary>
           <div class="analyticsGrid detailGrid">
             <section class="analyticsPanel">
-              <div class="cardTitle"><h3>Equipa por grupo</h3><div class="pctSmall">Escalões e géneros</div></div>
-              <div class="table-wrap"><table class="metricsTable seasonTable compact"><thead><tr><th>Grupo</th><th>Provas</th><th>Melhorias</th><th>Taxa</th><th>Média</th></tr></thead><tbody id="seasonTeamBody"></tbody></table></div>
+              <div class="cardTitle"><h3>Grupos</h3><div class="pctSmall">Comparação direta por género e escalão</div></div>
+              <div id="seasonTeamChart" class="detailMiniChart"></div>
+              <div class="table-wrap"><table class="metricsTable seasonTable compact"><thead><tr><th>Grupo</th><th>Atletas</th><th>Válidas</th><th>Melhoria</th><th>Pioria</th><th>Média</th><th>Por preencher</th></tr></thead><tbody id="seasonTeamBody"></tbody></table></div>
             </section>
             <section class="analyticsPanel">
-              <div class="cardTitle"><h3>Equipa por prova</h3><div class="pctSmall">Top eventos da época</div></div>
-              <div class="table-wrap"><table class="metricsTable seasonTable compact"><thead><tr><th>Prova</th><th>Provas</th><th>Atletas</th><th>Melhorias</th><th>Taxa</th><th>Melhor</th></tr></thead><tbody id="seasonEventBody"></tbody></table></div>
+              <div class="cardTitle"><h3>Provas</h3><div class="pctSmall">Desempenho e dimensão da amostra em cada prova</div></div>
+              <div id="seasonEventChart" class="detailMiniChart"></div>
+              <div class="table-wrap"><table class="metricsTable seasonTable compact"><thead><tr><th>Prova</th><th>Atletas</th><th>Válidas</th><th>Melhoria</th><th>Média vs. ref.</th><th>Piorias</th><th>Por preencher</th></tr></thead><tbody id="seasonEventBody"></tbody></table></div>
             </section>
           </div>
         </details>
@@ -1914,24 +2538,24 @@ function canonicalNameKey(name){const k=cleanNameKey(name);const aliases={
 };return aliases[k]||k}
 function mergeOfficialDatabase(){
   const byName=new Map();
-  state.database.forEach(a=>byName.set(canonicalNameKey(a.name),a));
+  state.database.forEach(a=>{byName.set(canonicalNameKey(a.name),a);if(a.officialSeedKey)byName.set(a.officialSeedKey,a)});
   officialDatabase().forEach(o=>{
     const key=canonicalNameKey(o.name);
     const existing=byName.get(key);
     if(existing){
-      existing.name=o.name;
-      existing.esc=normalizeEscValue(o.esc);
-      existing.birthYear=o.birthYear;
-      existing.age=o.age;
-      existing.gender=officialGenderFromName(o.name);
+      existing.name=existing.name||o.name;
+      existing.esc=normalizeEscValue(existing.esc||o.esc);
+      existing.birthYear=existing.birthYear||o.birthYear;
+      existing.age=existing.age||o.age;
+      existing.gender=(existing.gender==='F'||existing.gender==='M')?existing.gender:officialGenderFromName(existing.name||o.name);
+      existing.archived=!!existing.archived;
+      existing.officialSeedKey=existing.officialSeedKey||key;
     }else{
-      const fresh={id:uid(),...o,gender:officialGenderFromName(o.name)};
+      const fresh={id:uid(),...o,gender:officialGenderFromName(o.name),archived:false,officialSeedKey:key};
       state.database.push(fresh);
       byName.set(key,fresh);
     }
   });
-  const officialKeys=new Set(officialDatabase().map(o=>canonicalNameKey(o.name)));
-  state.database=state.database.filter(a=>officialKeys.has(canonicalNameKey(a.name)));
 }
 
 function cloneData(obj){return JSON.parse(JSON.stringify(obj||{}))}
@@ -1966,11 +2590,12 @@ function refreshSeasonPBs(){
   const ordered=state.competitions.map((comp,index)=>({comp,index})).sort((a,b)=>competitionChronologyValue(a.comp,a.index).localeCompare(competitionChronologyValue(b.comp,b.index),'pt'));
   const bestBefore=new Map();
   ordered.forEach(({comp})=>{
+    const course=seasonCourseText(comp);
     const currentFinals=[];
     (comp.athletes||[]).forEach(a=>{
       (a.events||[]).map((e,index)=>({e,index})).sort((x,y)=>eventChronologyValue(x.e,x.index).localeCompare(eventChronologyValue(y.e,y.index),'pt')).forEach(({e})=>{
         const eventName=normalizeEventName(e.event||'');
-        const key=athletePBKey(a)+'|'+eventName;
+        const key=athletePBKey(a)+'|'+eventName+'|'+course;
         const previous=bestBefore.get(key);
         if(!e.pbManual)e.pb=previous?.text || e.insc || '';
         const seconds=validFinalSeconds(e);
@@ -2008,7 +2633,7 @@ function ensureSeasonMode(){
 }
 
 function safeBindIds(){
-  const ids = ['appGrid','appLogoBox','appLogoText','appLogoImg','importFile','tabBackup','tabSeason','tabDatabase','tabSetup','tabEntries','tabResults','tabSeasonMetrics','compName','compPlace','compDateStart','compDateEnd','compLink','logoFile','filterEsc','filterEvent','sideSummary','backupPage','backupAthletes','backupCompetitions','backupResults','backupLast','seasonPage','seasonList','databasePage','databaseList','setupPage','selectionList','entriesPage','confirmPdfImportBtn','clearPdfImportBtn','federationPdfFile','pdfImportStatus','pdfImportPreview','setupList','resultsPage','seasonMetricsPage','seasonMetricsSummary','seasonCompetitionBody','seasonEventBody','seasonTeamBody','seasonTopHighlights','seasonRelayBody','seasonAthleteSelect','seasonIndividualBody','seasonAthleteDetailBody','printCompTitle','reportLogoText','reportLogoImg','viewCompName','viewCompPlace','viewCompDate','viewCompLink','confirmLenexImportBtn','clearLenexImportBtn','lenexFile','lenexImportStatus','lenexImportPreview','resultCompetitionSelect','resultOrder','resultsTable','resultsBody','mTotal','mGood','mBad','mPending','metricsPanel','metricsCharts','genderMetricsBody','escMetricsBody','globalMetricsBody','printSummaryBody','printReport'];
+  const ids = ['appGrid','appLogoBox','appLogoText','appLogoImg','importFile','tabBackup','tabSeason','tabDatabase','tabSetup','tabEntries','tabResults','tabSeasonMetrics','compName','compPlace','compDateStart','compDateEnd','compLink','logoFile','filterEsc','filterEvent','sideSummary','backupPage','backupAthletes','backupCompetitions','backupResults','backupLast','seasonPage','seasonList','databasePage','databaseSummary','databaseSearch','databaseEscFilter','databaseGenderFilter','databaseStatusFilter','databaseSort','databaseList','databaseProfile','setupPage','selectionList','entriesPage','confirmPdfImportBtn','clearPdfImportBtn','federationPdfFile','pdfImportStatus','pdfImportPreview','setupList','resultsPage','seasonMetricsPage','seasonMetricsSummary','seasonCompetitionBody','seasonEventBody','seasonTeamBody','seasonTopHighlights','seasonTrendAthleteSelect','seasonTrendEventSelect','seasonTrendChart','seasonScatterChart','seasonTeamChart','seasonEventChart','seasonRelayBody','seasonAthleteSelect','seasonIndividualBody','seasonAthleteDetailBody','seasonFilterFrom','seasonFilterTo','seasonFilterGender','seasonFilterEsc','seasonFilterCourse','seasonFilterEvent','seasonFilterMinValid','seasonCompareAthlete1','seasonCompareAthlete2','seasonCompareAthlete3','seasonCompareAthlete4','seasonCompareEvent','seasonComparisonChart','printCompTitle','reportLogoText','reportLogoImg','viewCompName','viewCompPlace','viewCompDate','viewCompLink','confirmLenexImportBtn','clearLenexImportBtn','lenexFile','lenexImportStatus','lenexImportPreview','resultCompetitionSelect','resultOrder','resultsTable','resultsBody','mTotal','mGood','mBad','mPending','metricsPanel','metricsCharts','genderMetricsBody','escMetricsBody','globalMetricsBody','printSummaryBody','printReport'];
   ids.forEach(id => { window[id] = document.getElementById(id); });
 }
 
@@ -2089,7 +2714,7 @@ function restoreManualRestorePoint(){const saved=localStorage.getItem(STORAGE_KE
 function clearAllData(){if(!confirm('Limpar todos os dados guardados neste ficheiro? Exporta um backup antes.'))return;localStorage.removeItem(STORAGE_KEY);location.reload()}
 function migrate(){
   state.database??=[];state.selectedIds??=[];state.athletes??=[];state.competitions??=[];state.activeCompetitionId??="";state.lastBackupAt??="";state.relayOverrides??={};
-  state.database.forEach(a=>{a.id??=uid();a.esc=normalizeEscValue(a.esc);a.birthYear??='';a.age??='';a.gender=officialGenderFromName(a.name)});
+  state.database.forEach(a=>{a.id??=uid();a.esc=normalizeEscValue(a.esc);a.birthYear??='';a.age??='';a.archived=!!a.archived;if(a.gender!=='F'&&a.gender!=='M')a.gender=officialGenderFromName(a.name)});
   mergeOfficialDatabase();
   ensureSeasonMode();
   state.athletes.forEach(a=>{
@@ -2099,7 +2724,7 @@ function migrate(){
   syncSelectedAthletes();
   save();
 }
-function syncSelectedAthletes(){state.selectedIds.forEach(id=>{const db=state.database.find(a=>a.id===id);if(db && !state.athletes.some(a=>a.dbId===id)){state.athletes.push({id:uid(),dbId:id,name:db.name,esc:db.esc,birthYear:db.birthYear,age:db.age,events:[],gender:officialGenderFromName(db.name)})}});state.athletes=state.athletes.filter(a=>!a.dbId || state.selectedIds.includes(a.dbId));state.athletes.forEach(a=>{const db=state.database.find(x=>x.id===a.dbId);if(db){a.name=db.name;a.esc=db.esc;a.birthYear=db.birthYear;a.age=db.age;a.gender=officialGenderFromName(db.name)}a.events??=[]})}
+function syncSelectedAthletes(){state.selectedIds.forEach(id=>{const db=state.database.find(a=>a.id===id);if(db && !state.athletes.some(a=>a.dbId===id)){state.athletes.push({id:uid(),dbId:id,name:db.name,esc:db.esc,birthYear:db.birthYear,age:db.age,events:[],gender:athleteGender(db)})}});state.athletes=state.athletes.filter(a=>!a.dbId || state.selectedIds.includes(a.dbId));state.athletes.forEach(a=>{const db=state.database.find(x=>x.id===a.dbId);if(db){a.name=db.name;a.esc=db.esc;a.birthYear=db.birthYear;a.age=db.age;a.gender=athleteGender(db)}a.events??=[]})}
 function save(){syncActiveCompetition(false);refreshSeasonPBs();localStorage.setItem(STORAGE_KEY,JSON.stringify(state))}
 function updateLogoUI(){
   safeBindIds();
@@ -2162,12 +2787,13 @@ function normalizeCompetitionDates(){
   }
   state.competition.date=formatCompetitionDate();
 }
-function saveAndRender(){state.competition={name:compName.value,place:compPlace.value,dateStart:compDateStart.value,dateEnd:compDateEnd.value,date:'',link:compLink.value};normalizeCompetitionDates();save();renderAll(false)}
+function saveAndRender(){state.competition={...(state.competition||{}),name:compName.value,place:compPlace.value,dateStart:compDateStart.value,dateEnd:compDateEnd.value,date:'',link:compLink.value};normalizeCompetitionDates();save();renderAll(false)}
 function syncCompetitionFromSetup(){saveAndRender()}
-function renderAll(renderSetup=true){safeBindIds();if(state.logoData===undefined)state.logoData='';state.resultOrder=state.resultOrder||'escalao';normalizeCompetitionDates();if(window.resultOrder)resultOrder.value=state.resultOrder;updateLogoUI();syncSelectedAthletes();syncActiveCompetition(false);refreshSeasonPBs();compName.value=state.competition.name||'';compPlace.value=state.competition.place||'';compDateStart.value=state.competition.dateStart||'';compDateEnd.value=state.competition.dateEnd||'';compLink.value=state.competition.link||'';const displayDate=formatCompetitionDate();viewCompName.textContent=state.competition.name||'';if(window.printCompTitle)printCompTitle.textContent=state.competition.name||'';viewCompPlace.textContent=state.competition.place||'';viewCompDate.textContent=displayDate;viewCompLink.textContent=state.competition.link||'';sideSummary.textContent=`${state.database.length} na base · ${state.selectedIds.length} selecionados · ${countEvents()} provas`;renderEventFilter();renderResultCompetitionSelect();renderDatabase();renderSelection();renderSeason();renderBackupStatus();if(renderSetup)renderSetupList();renderResults();renderSeasonMetrics()}
+function renderAll(renderSetup=true){safeBindIds();if(state.logoData===undefined)state.logoData='';state.resultOrder=state.resultOrder||'escalao';normalizeCompetitionDates();if(window.resultOrder)resultOrder.value=state.resultOrder;updateLogoUI();syncSelectedAthletes();syncActiveCompetition(false);refreshSeasonPBs();compName.value=state.competition.name||'';compPlace.value=state.competition.place||'';compDateStart.value=state.competition.dateStart||'';compDateEnd.value=state.competition.dateEnd||'';compLink.value=state.competition.link||'';const displayDate=formatCompetitionDate();viewCompName.textContent=state.competition.name||'';if(window.printCompTitle)printCompTitle.textContent=state.competition.name||'';viewCompPlace.textContent=state.competition.place||'';viewCompDate.textContent=displayDate;viewCompLink.textContent=state.competition.link||'';sideSummary.textContent=`${state.database.filter(a=>!a.archived).length} ativos · ${state.selectedIds.length} selecionados · ${countEvents()} provas`;renderEventFilter();renderResultCompetitionSelect();renderDatabase();renderSelection();renderSeason();renderBackupStatus();if(renderSetup)renderSetupList();renderResults();renderSeasonMetrics()}
 function countEvents(){return state.athletes.reduce((s,a)=>s+a.events.length,0)}
 function showPage(page){
   safeBindIds();
+  if(page!=='database'&&databaseDraftId){state.database=state.database.filter(a=>a.id!==databaseDraftId);databaseDraftId='';selectedDatabaseAthleteId='';editingDatabaseAthleteId=''}
   const pages={backup:window.backupPage,season:window.seasonPage,database:window.databasePage,setup:window.setupPage,entries:window.entriesPage,results:window.resultsPage,seasonMetrics:window.seasonMetricsPage};
   const tabs={backup:window.tabBackup,season:window.tabSeason,database:window.tabDatabase,results:window.tabResults,seasonMetrics:window.tabSeasonMetrics};
   Object.entries(pages).forEach(([key,el])=>{ if(el&&el.classList) el.classList.toggle('hidden',page!==key); });
@@ -2181,13 +2807,131 @@ function showPage(page){
   if(page==='results'){renderEventFilter();renderResultCompetitionSelect();renderResults();window.scrollTo({top:0,behavior:'smooth'})}
   if(page==='seasonMetrics'){renderSeasonMetrics();window.scrollTo({top:0,behavior:'smooth'})}
 }
-function addDatabaseAthlete(){state.database.push({id:uid(),name:'',esc:'A',birthYear:'',age:''});save();renderAll()}
-function updateDatabaseAthlete(id,field,value){const a=state.database.find(x=>x.id===id);if(!a)return;a[field]=value;const live=state.athletes.find(x=>x.dbId===id);if(live){live.name=a.name;live.esc=a.esc;live.birthYear=a.birthYear;live.age=a.age}save();/* Important: do not re-render while typing. Re-rendering replaces the focused input and makes the page feel like it refreshes after every letter. The updated data is saved immediately and the other pages refresh when opened. */}
-function removeDatabaseAthlete(id){if(!confirm('Remover da base de dados? Também remove esta atleta do evento atual.'))return;state.database=state.database.filter(a=>a.id!==id);state.selectedIds=state.selectedIds.filter(x=>x!==id);state.athletes=state.athletes.filter(a=>a.dbId!==id);save();renderAll()}
-function escOptions(current){return ['A','B','C'].map(x=>`<option value="${x}" ${current===x?'selected':''}>Cadete ${x}</option>`).join('')}
-function renderDatabase(){databaseList.innerHTML=''; if(!state.database.length){databaseList.innerHTML='<div class="empty">Ainda não existem atletas na base de dados.</div>';return} state.database.forEach(a=>{const row=document.createElement('div');row.className='databaseRow';row.innerHTML=`<div><label>Atleta</label><input value="${esc(a.name)}" placeholder="Nome" oninput="updateDatabaseAthlete('${a.id}','name',this.value)"></div><div><label>Escalão</label><select onchange="updateDatabaseAthlete('${a.id}','esc',this.value)">${escOptions(a.esc)}</select></div><div><label>Nascimento</label><input value="${esc(a.birthYear)}" placeholder="2014" oninput="updateDatabaseAthlete('${a.id}','birthYear',this.value)"></div><div><label>Idade</label><input value="${esc(a.age)}" placeholder="11" oninput="updateDatabaseAthlete('${a.id}','age',this.value)"></div><button class="small danger" onclick="removeDatabaseAthlete('${a.id}')">Remover</button>`;databaseList.appendChild(row)})}
-function toggleSelection(id,checked){if(checked){if(!state.selectedIds.includes(id))state.selectedIds.push(id);const db=state.database.find(a=>a.id===id);if(db && !state.athletes.some(a=>a.dbId===id))state.athletes.push({id:uid(),dbId:id,name:db.name,esc:db.esc,birthYear:db.birthYear,age:db.age,events:[],gender:officialGenderFromName(db.name)})}else{state.selectedIds=state.selectedIds.filter(x=>x!==id);state.athletes=state.athletes.filter(a=>a.dbId!==id)}save();renderAll()}
-function renderSelection(){selectionList.innerHTML='';if(!state.database.length){selectionList.innerHTML='<div class="empty">Primeiro adiciona atletas na Base de Dados.</div>';return} const sorted=[...state.database].sort((a,b)=>(normalizeEscValue(a.esc)+a.name).localeCompare(normalizeEscValue(b.esc)+b.name)); let last=''; sorted.forEach(a=>{const group=normalizeEscValue(a.esc);if(group!==last){const title=document.createElement('div');title.className='groupTitle';title.textContent='Cadete '+group;selectionList.appendChild(title);last=group}const row=document.createElement('label');row.className='athletePick';row.innerHTML=`<input type="checkbox" ${state.selectedIds.includes(a.id)?'checked':''} onchange="toggleSelection('${a.id}',this.checked)"><b>${esc(a.name||'Sem nome')}</b><span>Cadete ${esc(group)}</span>`;selectionList.appendChild(row)})}
+let selectedDatabaseAthleteId='';
+let editingDatabaseAthleteId='';
+let databaseDraftId='';
+function databaseSeasonStartYear(){
+  const years=(state.competitions||[]).flatMap(c=>[c?.competition?.dateStart,c?.competition?.dateEnd]).filter(Boolean).map(v=>Number(String(v).slice(0,4))).filter(Number.isFinite);
+  if(years.length)return Math.min(...years);
+  const now=new Date();return now.getMonth()>=8?now.getFullYear():now.getFullYear()-1;
+}
+function databaseAthleteAge(a){const year=Number(a?.birthYear);return Number.isFinite(year)&&year>1900?Math.max(0,databaseSeasonStartYear()-year):(a?.age||'—')}
+function databaseAthleteMatches(record,db){return record?.dbId===db.id || (!record?.dbId&&canonicalNameKey(record?.name)===canonicalNameKey(db.name))}
+function databaseAthleteUsage(id){
+  const db=state.database.find(a=>a.id===id);const result={meets:new Set(),swims:0,valid:0,lastIso:'',lastLabel:'—',best:new Map()};
+  if(!db)return result;
+  (state.competitions||[]).forEach(comp=>{
+    const athlete=(comp.athletes||[]).find(a=>databaseAthleteMatches(a,db));if(!athlete)return;
+    const events=athlete.events||[];if(events.length)result.meets.add(comp.id||seasonCompetitionName(comp));
+    const iso=comp?.competition?.dateEnd||comp?.competition?.dateStart||'';
+    if(events.length&&iso>=result.lastIso){result.lastIso=iso;result.lastLabel=seasonCompetitionName(comp)}
+    events.forEach(event=>{
+      result.swims++;const seconds=validFinalSeconds(event);if(seconds==null)return;result.valid++;
+      const eventName=normalizeEventName(event.event||'Sem prova')||'Sem prova';const course=seasonCourseText(comp);const key=eventName+'|'+course;
+      const swim={event,eventName,course,seconds,competition:comp,competitionName:seasonCompetitionName(comp),date:seasonCompetitionDate(comp)};
+      const current=result.best.get(key);if(!current||seconds<current.seconds)result.best.set(key,swim);
+    });
+  });
+  return result;
+}
+function databaseNameIssue(a){
+  if(!String(a?.name||'').trim())return 'Nome em falta';
+  const key=canonicalNameKey(a.name);const duplicate=state.database.find(other=>other.id!==a.id&&canonicalNameKey(other.name)===key);
+  if(duplicate)return 'Possível duplicado';
+  const editDistance=(left,right)=>{const a1=[...left],b1=[...right],row=Array.from({length:b1.length+1},(_,i)=>i);a1.forEach((char,i)=>{let previous=row[0];row[0]=i+1;b1.forEach((other,j)=>{const old=row[j+1];row[j+1]=Math.min(row[j+1]+1,row[j]+1,previous+(char===other?0:1));previous=old})});return row[b1.length]};
+  const similar=state.database.find(other=>other.id!==a.id&&!other.archived&&key.length>7&&editDistance(key,canonicalNameKey(other.name))<=2);
+  return similar?'Confirmar nome':'';
+}
+function syncDatabaseAthleteAcrossSeason(db){
+  if(!db)return;
+  const update=athlete=>{athlete.name=db.name;athlete.esc=normalizeEscValue(db.esc);athlete.birthYear=db.birthYear;athlete.age=databaseAthleteAge(db);athlete.gender=athleteGender(db)};
+  state.athletes.filter(a=>databaseAthleteMatches(a,db)).forEach(update);
+  (state.competitions||[]).forEach(comp=>(comp.athletes||[]).filter(a=>databaseAthleteMatches(a,db)).forEach(update));
+}
+function addDatabaseAthlete(){
+  const athlete={id:uid(),name:'',esc:'A',birthYear:'',age:'',gender:'M',archived:false,_draft:true};
+  state.database.push(athlete);databaseDraftId=athlete.id;selectedDatabaseAthleteId=athlete.id;editingDatabaseAthleteId=athlete.id;
+  if(window.databaseStatusFilter)databaseStatusFilter.value='active';if(window.databaseSearch)databaseSearch.value='';if(window.databaseEscFilter)databaseEscFilter.value='';if(window.databaseGenderFilter)databaseGenderFilter.value='';renderDatabase();requestAnimationFrame(()=>window.databaseProfile?.scrollIntoView({behavior:'smooth',block:'start'}));
+}
+function updateDatabaseAthlete(id,field,value){
+  const a=state.database.find(x=>x.id===id);if(!a)return;a[field]=field==='esc'?normalizeEscValue(value):value;
+  if(field==='birthYear')a.age=databaseAthleteAge(a);if(field==='gender'&&(value!=='F'&&value!=='M'))a.gender=officialGenderFromName(a.name);
+  syncDatabaseAthleteAcrossSeason(a);save();
+}
+function saveDatabaseAthlete(id){
+  const athlete=state.database.find(a=>a.id===id);if(!athlete)return;
+  const name=String(document.getElementById('databaseEditName')?.value||'').trim();
+  const gender=document.getElementById('databaseEditGender')?.value||'M';const escValue=normalizeEscValue(document.getElementById('databaseEditEsc')?.value||'A');
+  const birthValue=String(document.getElementById('databaseEditBirthYear')?.value||'').replace(/\D/g,'').slice(0,4);
+  if(!name){alert('Indica o nome do atleta.');document.getElementById('databaseEditName')?.focus();return}
+  const duplicate=state.database.find(a=>a.id!==id&&canonicalNameKey(a.name)===canonicalNameKey(name));
+  if(duplicate){alert(`Já existe um atleta com este nome: ${duplicate.name}.`);return}
+  athlete.name=name;athlete.gender=gender==='F'?'F':'M';athlete.esc=escValue;athlete.birthYear=birthValue;athlete.age=databaseAthleteAge(athlete);athlete.archived=!!athlete.archived;delete athlete._draft;
+  databaseDraftId='';editingDatabaseAthleteId='';syncDatabaseAthleteAcrossSeason(athlete);save();renderAll(false);selectDatabaseAthlete(id,false);
+}
+function cancelDatabaseAthleteEdit(){
+  if(databaseDraftId){state.database=state.database.filter(a=>a.id!==databaseDraftId);selectedDatabaseAthleteId='';databaseDraftId=''}
+  editingDatabaseAthleteId='';renderDatabase();
+}
+function editDatabaseAthlete(id){selectedDatabaseAthleteId=id;editingDatabaseAthleteId=id;renderDatabase();document.getElementById('databaseEditName')?.focus()}
+function archiveDatabaseAthlete(id){
+  const athlete=state.database.find(a=>a.id===id);if(!athlete)return;
+  if(!athlete.archived&&!confirm(`Arquivar ${athlete.name}? O histórico de resultados será mantido.`))return;
+  athlete.archived=!athlete.archived;save();renderAll(false);selectDatabaseAthlete(id,false);
+}
+function removeDatabaseAthlete(id){
+  const athlete=state.database.find(a=>a.id===id);if(!athlete)return;const usage=databaseAthleteUsage(id);
+  if(usage.swims){if(!athlete.archived)archiveDatabaseAthlete(id);else alert('Este atleta tem histórico competitivo e deve permanecer arquivado.');return}
+  if(!confirm(`Apagar ${athlete.name||'este atleta'} definitivamente?`))return;
+  state.database=state.database.filter(a=>a.id!==id);state.selectedIds=state.selectedIds.filter(x=>x!==id);state.athletes=state.athletes.filter(a=>a.dbId!==id);
+  (state.competitions||[]).forEach(comp=>{comp.selectedIds=(comp.selectedIds||[]).filter(x=>x!==id);comp.athletes=(comp.athletes||[]).filter(a=>a.dbId!==id)});
+  if(selectedDatabaseAthleteId===id)selectedDatabaseAthleteId='';save();renderAll(false);
+}
+function escOptions(current){return ['A','B','C'].map(x=>`<option value="${x}" ${normalizeEscValue(current)===x?'selected':''}>Cadete ${x}</option>`).join('')}
+function genderOptions(current){return `<option value="F" ${current==='F'?'selected':''}>Feminino</option><option value="M" ${current!=='F'?'selected':''}>Masculino</option>`}
+function renderDatabaseSummary(){
+  if(!window.databaseSummary)return;const rows=state.database.filter(a=>!a._draft);const active=rows.filter(a=>!a.archived);
+  const values=[['Atletas ativos',active.length],['Cadete A',active.filter(a=>normalizeEscValue(a.esc)==='A').length],['Cadete B',active.filter(a=>normalizeEscValue(a.esc)==='B').length],['Cadete C',active.filter(a=>normalizeEscValue(a.esc)==='C').length],['Arquivados',rows.filter(a=>a.archived).length]];
+  databaseSummary.innerHTML=values.map(([label,value],index)=>`<div class="databaseSummaryItem ${index===4?'archived':''}"><span>${label}</span><b>${value}</b></div>`).join('');
+}
+function databaseFilteredAthletes(){
+  const search=cleanNameKey(window.databaseSearch?.value||'');const escFilter=window.databaseEscFilter?.value||'';const gender=window.databaseGenderFilter?.value||'';const status=window.databaseStatusFilter?.value||'active';const sort=window.databaseSort?.value||'name';
+  const usageCache=new Map();const usage=id=>{if(!usageCache.has(id))usageCache.set(id,databaseAthleteUsage(id));return usageCache.get(id)};
+  const rows=state.database.filter(a=>{
+    if(search&&!cleanNameKey(a.name).includes(search))return false;if(escFilter&&normalizeEscValue(a.esc)!==escFilter)return false;if(gender&&athleteGender(a)!==gender)return false;
+    if(status==='active'&&a.archived)return false;if(status==='archived'&&!a.archived)return false;return true;
+  });
+  rows.sort((a,b)=>{if(sort==='events')return usage(b.id).swims-usage(a.id).swims||String(a.name).localeCompare(String(b.name),'pt');if(sort==='recent')return String(usage(b.id).lastIso).localeCompare(String(usage(a.id).lastIso)||'')||String(a.name).localeCompare(String(b.name),'pt');return String(a.name).localeCompare(String(b.name),'pt')});
+  return {rows,usage};
+}
+function renderDatabase(){
+  if(!window.databaseList)return;renderDatabaseSummary();const {rows,usage}=databaseFilteredAthletes();
+  if(!rows.length){databaseList.innerHTML='<div class="empty databaseEmpty">Nenhum atleta corresponde à pesquisa e aos filtros escolhidos.</div>';renderDatabaseProfile();return}
+  const groups=['A','B','C'];let body='';groups.forEach(group=>{
+    const groupRows=rows.filter(a=>normalizeEscValue(a.esc)===group);if(!groupRows.length)return;
+    body+=`<tr class="databaseGroupRow"><td colspan="8">Cadete ${group} · ${groupRows.length} atleta${groupRows.length===1?'':'s'}</td></tr>`;
+    groupRows.forEach(a=>{const stats=usage(a.id);const issue=databaseNameIssue(a);const selected=a.id===selectedDatabaseAthleteId;const gender=athleteGender(a);
+      body+=`<tr class="databaseAthleteRow ${selected?'selected':''} ${a.archived?'archived':''}" onclick="selectDatabaseAthlete('${escAttr(a.id)}')"><td class="databaseNameCell"><div class="databaseNameLine"><span>${esc(a.name||'Atleta sem nome')}</span>${issue?`<span class="databaseIssue">${esc(issue)}</span>`:''}${a.archived?'<span class="databaseState">Arquivado</span>':''}</div></td><td><span class="databaseGender ${gender==='F'?'female':''}">${gender}</span></td><td>${esc(a.birthYear||'—')}</td><td>${esc(databaseAthleteAge(a))}</td><td>${esc(normalizeEscValue(a.esc))}</td><td>${stats.swims}</td><td>${esc(stats.lastLabel)}</td><td><div class="databaseActions"><button class="small secondary" type="button" onclick="event.stopPropagation();editDatabaseAthlete('${escAttr(a.id)}')">Editar</button><button class="small ${a.archived?'secondary':'danger'}" type="button" onclick="event.stopPropagation();archiveDatabaseAthlete('${escAttr(a.id)}')">${a.archived?'Reativar':'Arquivar'}</button>${stats.swims?'':`<button class="small danger" type="button" onclick="event.stopPropagation();removeDatabaseAthlete('${escAttr(a.id)}')">Apagar</button>`}</div></td></tr>`;
+    });
+  });
+  databaseList.innerHTML=`<div class="databaseTableWrap"><table class="databaseTable"><colgroup><col style="width:25%"><col style="width:7%"><col style="width:9%"><col style="width:7%"><col style="width:7%"><col style="width:8%"><col style="width:16%"><col style="width:21%"></colgroup><thead><tr><th>Atleta</th><th>Género</th><th>Nascimento</th><th>Idade</th><th>Esc.</th><th>Provas</th><th>Último evento</th><th>Ações</th></tr></thead><tbody>${body}</tbody></table></div>`;
+  renderDatabaseProfile();
+}
+function selectDatabaseAthlete(id,scroll=true){selectedDatabaseAthleteId=id;editingDatabaseAthleteId='';renderDatabase();if(scroll)window.databaseProfile?.scrollIntoView({behavior:'smooth',block:'start'})}
+function renderDatabaseProfile(){
+  if(!window.databaseProfile)return;const athlete=state.database.find(a=>a.id===selectedDatabaseAthleteId);
+  if(!athlete){databaseProfile.classList.add('hidden');databaseProfile.innerHTML='';return}
+  databaseProfile.classList.remove('hidden');const usage=databaseAthleteUsage(athlete.id);
+  if(editingDatabaseAthleteId===athlete.id){
+    databaseProfile.innerHTML=`<div class="databaseProfileHeader"><div><h3>${athlete._draft?'Novo atleta':'Editar atleta'}</h3><div class="databaseProfileMeta">A idade é calculada automaticamente para a época ${databaseSeasonStartYear()}/${String(databaseSeasonStartYear()+1).slice(-2)}.</div></div><div class="databaseProfileActions"><button class="red" onclick="saveDatabaseAthlete('${escAttr(athlete.id)}')">Guardar</button><button class="secondary" onclick="cancelDatabaseAthleteEdit()">Cancelar</button></div></div><div class="databaseEditGrid"><label>Nome<input id="databaseEditName" value="${escAttr(athlete.name)}" placeholder="Nome completo"></label><label>Género<select id="databaseEditGender">${genderOptions(athleteGender(athlete))}</select></label><label>Escalão<select id="databaseEditEsc">${escOptions(athlete.esc)}</select></label><label>Ano de nascimento<input id="databaseEditBirthYear" inputmode="numeric" maxlength="4" value="${escAttr(athlete.birthYear)}" placeholder="2014"></label></div><p class="databaseEditHint">As alterações de nome, género e escalão são aplicadas ao histórico ligado a este atleta. Os tempos e os eventos não são alterados.</p>`;
+    return;
+  }
+  const bestRows=[...usage.best.values()].sort((a,b)=>eventOrderValue(a.event)-eventOrderValue(b.event)||a.seconds-b.seconds).map(swim=>`<tr><td>${esc(swim.eventName)}</td><td>${esc(swim.course)}</td><td class="timeCell">${timeWithSplitsHtml(swim.event,swim.event.final||'—')}</td><td>${esc(swim.date)}</td><td>${esc(swim.competitionName)}</td></tr>`).join('');
+  databaseProfile.innerHTML=`<div class="databaseProfileHeader"><div><h3>${esc(athlete.name||'Atleta sem nome')}</h3><div class="databaseProfileMeta">${athleteGender(athlete)==='F'?'Feminino':'Masculino'} · Cadete ${esc(normalizeEscValue(athlete.esc))} · ${esc(athlete.birthYear||'Nascimento por preencher')}</div></div><div class="databaseProfileActions"><button class="secondary" onclick="editDatabaseAthlete('${escAttr(athlete.id)}')">Editar</button>${usage.valid?`<button class="secondary" onclick="openDatabaseAthleteMetrics('${escAttr(athlete.id)}')">Abrir métricas</button>`:''}<button class="${athlete.archived?'secondary':'danger'}" onclick="archiveDatabaseAthlete('${escAttr(athlete.id)}')">${athlete.archived?'Reativar atleta':'Arquivar atleta'}</button></div></div><div class="databaseProfileStats"><div class="databaseProfileStat"><span>Idade na época</span><b>${esc(databaseAthleteAge(athlete))}</b></div><div class="databaseProfileStat"><span>Eventos</span><b>${usage.meets.size}</b></div><div class="databaseProfileStat"><span>Provas</span><b>${usage.swims}</b></div><div class="databaseProfileStat"><span>Resultados válidos</span><b>${usage.valid}</b></div><div class="databaseProfileStat"><span>Melhores marcas</span><b>${usage.best.size}</b></div></div><h4>Melhores tempos por prova</h4><div class="table-wrap"><table class="databaseProfileTable"><thead><tr><th>Prova</th><th>Piscina</th><th>Melhor tempo</th><th>Data</th><th>Evento</th></tr></thead><tbody>${bestRows||'<tr><td colspan="5">Ainda não existem resultados válidos para este atleta.</td></tr>'}</tbody></table></div>`;
+}
+function openDatabaseAthleteMetrics(id){showPage('seasonMetrics');requestAnimationFrame(()=>{selectSeasonAthlete(id);document.getElementById('seasonAthleteSelect')?.scrollIntoView({behavior:'smooth',block:'center'})})}
+function toggleSelection(id,checked){const db=state.database.find(a=>a.id===id);if(db?.archived){renderSelection();return}if(checked){if(!state.selectedIds.includes(id))state.selectedIds.push(id);if(db && !state.athletes.some(a=>a.dbId===id))state.athletes.push({id:uid(),dbId:id,name:db.name,esc:db.esc,birthYear:db.birthYear,age:db.age,events:[],gender:athleteGender(db)})}else{state.selectedIds=state.selectedIds.filter(x=>x!==id);state.athletes=state.athletes.filter(a=>a.dbId!==id)}save();renderAll()}
+function renderSelection(){selectionList.innerHTML='';const available=state.database.filter(a=>!a.archived||state.selectedIds.includes(a.id));if(!available.length){selectionList.innerHTML='<div class="empty">Primeiro adiciona atletas ativos na Base de Dados.</div>';return} const sorted=[...available].sort((a,b)=>(normalizeEscValue(a.esc)+a.name).localeCompare(normalizeEscValue(b.esc)+b.name)); let last=''; sorted.forEach(a=>{const group=normalizeEscValue(a.esc);if(group!==last){const title=document.createElement('div');title.className='groupTitle';title.textContent='Cadete '+group;selectionList.appendChild(title);last=group}const row=document.createElement('label');row.className='athletePick';row.innerHTML=`<input type="checkbox" ${state.selectedIds.includes(a.id)?'checked':''} ${a.archived?'disabled':''} onchange="toggleSelection('${a.id}',this.checked)"><b>${esc(a.name||'Sem nome')}</b><span>${a.archived?'Arquivado':'Cadete '+esc(group)}</span>`;selectionList.appendChild(row)})}
 function addEvent(athleteId){const a=state.athletes.find(x=>x.id===athleteId);if(!a)return;a.events.push({id:uid(),eventNo:'',event:'',pb:'',pbManual:false,insc:'',rank:'',final:'',obs:'',splits:[]});save();renderSetupList();renderEventFilter();renderResults();sideSummary.textContent=`${state.database.length} na base · ${state.selectedIds.length} selecionados · ${countEvents()} provas`}
 function removeEvent(athleteId,eventId){const a=state.athletes.find(x=>x.id===athleteId);if(!a)return;a.events=a.events.filter(e=>e.id!==eventId);save();renderSetupList();renderEventFilter();renderResults();sideSummary.textContent=`${state.database.length} na base · ${state.selectedIds.length} selecionados · ${countEvents()} provas`}
 function updateEvent(athleteId,eventId,field,value){const a=state.athletes.find(x=>x.id===athleteId);if(!a)return;const e=a.events.find(x=>x.id===eventId);if(!e)return;e[field]=(field==='event'?normalizeEventName(value):(field==='eventNo'?normalizeEventNo(value):value));if(field==='pb')e.pbManual=!!e.pb;if(field==='event'||field==='eventNo')e.pbManual=false;save();renderResults();renderEventFilter();sideSummary.textContent=`${state.database.length} na base · ${state.selectedIds.length} selecionados · ${countEvents()} provas`}
@@ -2522,7 +3266,7 @@ function confirmFederationImport(){
     rows.sort((a,b)=>eventOrderValue(a)-eventOrderValue(b)||String(a.event).localeCompare(String(b.event),'pt'));
     if(!state.selectedIds.includes(dbId))state.selectedIds.push(dbId);
     let live=state.athletes.find(a=>a.dbId===dbId);
-    if(!live){live={id:uid(),dbId,name:db.name,esc:db.esc,birthYear:db.birthYear,age:db.age,gender:officialGenderFromName(db.name),events:[]};state.athletes.push(live)}else{live.gender=officialGenderFromName(db.name)}
+    if(!live){live={id:uid(),dbId,name:db.name,esc:db.esc,birthYear:db.birthYear,age:db.age,gender:athleteGender(db),events:[]};state.athletes.push(live)}else{live.gender=athleteGender(db)}
     rows.forEach(r=>{
       const existing=live.events.find(e=>e.event===r.event && String(e.eventNo||'')===String(r.eventNo||'')) || live.events.find(e=>e.event===r.event);
       if(existing){
@@ -2870,7 +3614,7 @@ function confirmLenexImport(){
     rows.sort((a,b)=>eventOrderValue(a)-eventOrderValue(b)||String(a.event).localeCompare(String(b.event),'pt'));
     if(!state.selectedIds.includes(dbId))state.selectedIds.push(dbId);
     let live=state.athletes.find(a=>a.dbId===dbId);
-    if(!live){live={id:uid(),dbId,name:db.name,esc:db.esc,birthYear:db.birthYear,age:db.age,gender:officialGenderFromName(db.name),events:[]};state.athletes.push(live)}else{live.gender=officialGenderFromName(db.name)}
+    if(!live){live={id:uid(),dbId,name:db.name,esc:db.esc,birthYear:db.birthYear,age:db.age,gender:athleteGender(db),events:[]};state.athletes.push(live)}else{live.gender=athleteGender(db)}
     rows.forEach(r=>{
       const existing=live.events.find(e=>String(normalizeEventNo(e.eventNo||''))===String(normalizeEventNo(r.eventNo||'')) && normalizeEventName(e.event)===normalizeEventName(r.event)) || live.events.find(e=>normalizeEventName(e.event)===normalizeEventName(r.event));
       const payload={eventNo:normalizeEventNo(r.eventNo),event:normalizeEventName(r.event),pb:r.insc||'',pbManual:false,insc:r.insc||'',rank:normalizeRank(r.rank||''),final:r.final||'',obs:r.obs||'',splits:normalizeSplitRows(r.splits||[],r.final||'',r.event||'')};
@@ -3018,9 +3762,37 @@ function seasonRateText(bucket){return bucket.valid?pctText(bucket.good,bucket.v
 function seasonMetricCells(bucket){
   return `<td>${bucket.total}</td><td>${metricCell(bucket.good,bucket.total)}</td><td>${metricCell(bucket.bad,bucket.total)}</td><td>${metricCell(bucket.pending,bucket.total)}</td>`;
 }
-function collectSeasonMetrics(){
+function renderSeasonFilterOptions(){
+  if(!window.seasonFilterEvent)return;
+  const current=seasonFilterEvent.value;
+  seasonFilterEvent.innerHTML='<option value="">Todas</option>'+EVENTS.map(event=>`<option value="${escAttr(event)}" ${event===current?'selected':''}>${esc(event)}</option>`).join('');
+}
+function currentSeasonMetricFilters(){
+  return {
+    from:window.seasonFilterFrom?.value||'',to:window.seasonFilterTo?.value||'',gender:window.seasonFilterGender?.value||'',esc:window.seasonFilterEsc?.value||'',course:window.seasonFilterCourse?.value||'',event:normalizeEventName(window.seasonFilterEvent?.value||''),minValid:Number(window.seasonFilterMinValid?.value||0)
+  };
+}
+function clearSeasonMetricFilters(){
+  ['seasonFilterFrom','seasonFilterTo','seasonFilterGender','seasonFilterEsc','seasonFilterCourse','seasonFilterEvent','seasonFilterMinValid'].forEach(id=>{const el=window[id];if(el)el.value=id==='seasonFilterMinValid'?'0':''});
+  renderSeasonMetrics();
+}
+function seasonCompetitionPassesFilters(comp,filters){
+  const start=comp?.competition?.dateStart||comp?.competition?.dateEnd||'';
+  const end=comp?.competition?.dateEnd||start;
+  if(filters.from && end && end<filters.from)return false;
+  if(filters.to && start && start>filters.to)return false;
+  if(filters.course && seasonCourseText(comp)!==filters.course)return false;
+  return true;
+}
+function seasonAthletePassesFilters(a,filters){
+  if(filters.gender && athleteGender(a)!==filters.gender)return false;
+  if(filters.esc && normalizeEscValue(a.esc)!==filters.esc)return false;
+  return true;
+}
+function collectSeasonMetrics(options={}){
   syncActiveCompetition(false);
-  const competitions=Array.isArray(state.competitions)?state.competitions:[];
+  const filters=options.ignoreFilters?{from:'',to:'',gender:'',esc:'',course:'',event:'',minValid:0}:currentSeasonMetricFilters();
+  const competitions=(Array.isArray(state.competitions)?state.competitions:[]).filter(comp=>seasonCompetitionPassesFilters(comp,filters));
   const global=seasonBucket({label:'Época'});
   const byCompetition=new Map();
   const byEvent=new Map();
@@ -3030,43 +3802,322 @@ function collectSeasonMetrics(){
   competitions.forEach(comp=>{
     ensure(byCompetition,comp.id,{label:seasonCompetitionName(comp),competition:comp,selectedCount:(comp.selectedIds||[]).length});
   });
-  [['team','Equipa'],['gender-F','Feminino'],['gender-M','Masculino'],['esc-A','Cadete A'],['esc-B','Cadete B'],['esc-C','Cadete C']].forEach(([key,label])=>ensure(byTeam,key,{label}));
+  [['team','Equipa'],['gender-F','Feminino'],['gender-M','Masculino'],['esc-A','Cadete A'],['esc-B','Cadete B'],['esc-C','Cadete C'],['group-F-A','Feminino A'],['group-M-A','Masculino A'],['group-F-B','Feminino B'],['group-M-B','Masculino B'],['group-F-C','Feminino C'],['group-M-C','Masculino C']].forEach(([key,label])=>ensure(byTeam,key,{label}));
   competitions.forEach(comp=>{
     (comp.athletes||[]).forEach(a=>{
       const athleteKey=seasonAthleteKey(a);
+      if(!seasonAthletePassesFilters(a,filters))return;
       const athlete=ensure(byAthlete,athleteKey,{key:athleteKey,label:a.name||'Sem nome',esc:normalizeEscValue(a.esc),gender:athleteGender(a)});
       (a.events||[]).forEach(e=>{
         const eventName=normalizeEventName(e.event||'Sem prova')||'Sem prova';
-        const eventBucket=ensure(byEvent,eventName,{label:eventName,event:eventName});
+        if(filters.event && eventName!==filters.event)return;
+        const course=seasonCourseText(comp);
+        const eventKey=`${eventName}|${course}`;
+        const eventBucket=ensure(byEvent,eventKey,{label:`${eventName} · ${course}`,event:eventName,course});
         const compBucket=ensure(byCompetition,comp.id,{label:seasonCompetitionName(comp),competition:comp,selectedCount:(comp.selectedIds||[]).length});
-        const teamBuckets=[global,compBucket,eventBucket,ensure(byTeam,'team',{label:'Equipa'}),ensure(byTeam,'gender-'+athleteGender(a),{label:athleteGender(a)==='F'?'Feminino':'Masculino'}),ensure(byTeam,'esc-'+normalizeEscValue(a.esc),{label:escLabel(a.esc)})];
+        const gender=athleteGender(a)==='F'?'F':'M';
+        const escGroup=normalizeEscValue(a.esc);
+        const teamBuckets=[global,compBucket,eventBucket,ensure(byTeam,'team',{label:'Equipa'}),ensure(byTeam,'gender-'+gender,{label:gender==='F'?'Feminino':'Masculino'}),ensure(byTeam,'esc-'+escGroup,{label:escLabel(a.esc)}),ensure(byTeam,`group-${gender}-${escGroup}`,{label:`${gender==='F'?'Feminino':'Masculino'} ${escGroup}`})];
         let result=null;
         teamBuckets.forEach(bucket=>{result=applySeasonMetric(bucket,a,e,comp)});
+        eventBucket.rows.push({competition:comp,athlete:a,event:e,result});
         applySeasonMetric(athlete,a,e,comp);
         athlete.rows.push({competition:comp,athlete:a,event:e,result});
       });
     });
   });
-  return {competitions,global,byCompetition,byEvent,byTeam,byAthlete};
+  return {competitions,global,byCompetition,byEvent,byTeam,byAthlete,filters};
 }
 function renderSeasonMetrics(){
   if(!window.seasonMetricsSummary)return;
+  renderSeasonFilterOptions();
   const data=collectSeasonMetrics();
   const {competitions,global,byCompetition,byEvent,byTeam,byAthlete}=data;
   seasonMetricsSummary.innerHTML=[
-    ['Eventos',competitions.length],
-    ['Provas',global.total],
-    ['Melhorias',`${global.good} (${seasonRateText(global)})`],
-    ['Média',seasonAverageText(global)],
-    ['Por preencher',global.pending]
-  ].map(([label,value])=>`<div class="metric"><div class="label">${label}</div><div class="value">${value}</div></div>`).join('');
+    ['Eventos',competitions.length,'Eventos incluídos pelos filtros atuais.'],
+    ['Provas',global.total,'Todas as provas incluídas pelos filtros atuais.'],
+    ['Melhorias válidas',`${global.good} / ${global.valid} (${seasonRateText(global)})`,'Resultados finais mais rápidos do que a referência, divididos pelas comparações válidas.'],
+    ['Média vs. referência',seasonAverageText(global),'Diferença média entre o tempo final e a referência. Um valor negativo significa que a equipa foi mais rápida.'],
+    ['Por preencher',global.pending,'Provas sem resultado final ou sem referência válida.']
+  ].map(([label,value,help])=>`<div class="metric" title="${escAttr(help)}"><div class="label">${label}</div><div class="value">${value}</div></div>`).join('');
   renderSeasonCompetitionTable([...byCompetition.values()]);
+  renderSeasonTrendChart([...byAthlete.values()]);
+  renderSeasonScatterChart([...byAthlete.values()]);
+  renderSeasonComparison([...byAthlete.values()]);
   renderSeasonEventTable([...byEvent.values()]);
   renderSeasonTeamTable(byTeam);
   renderSeasonHighlights(data);
   renderSeasonRelays([...byAthlete.values()]);
   renderSeasonIndividualTable([...byAthlete.values()]);
 }
+function renderSeasonComparison(rows){
+  if(!window.seasonComparisonChart)return;
+  const athletes=rows.filter(b=>seasonAthleteSwims(b).length && b.valid>=currentSeasonMetricFilters().minValid).sort((a,b)=>String(a.label).localeCompare(String(b.label),'pt'));
+  const selects=[window.seasonCompareAthlete1,window.seasonCompareAthlete2,window.seasonCompareAthlete3,window.seasonCompareAthlete4].filter(Boolean);
+  const defaults=[athletes[0]?.key||'',athletes[1]?.key||'','',''];
+  selects.forEach((select,index)=>{const current=athletes.some(b=>b.key===select.value)?select.value:defaults[index];select.innerHTML='<option value="">Nenhum</option>'+athletes.map(b=>`<option value="${escAttr(b.key)}" ${b.key===current?'selected':''}>${esc(normalizeEscValue(b.esc))} - ${esc(b.label)}</option>`).join('')});
+  const selected=selects.map(s=>athletes.find(b=>b.key===s.value)).filter(Boolean);
+  const groups=new Map();
+  selected.forEach(bucket=>seasonAthleteSwims(bucket).forEach(swim=>{const key=`${swim.eventName}|${swim.course}`;if(!groups.has(key))groups.set(key,{key,label:`${swim.eventName} · ${swim.course}`,participants:new Set()});groups.get(key).participants.add(bucket.key)}));
+  const eventGroups=[...groups.values()].sort((a,b)=>b.participants.size-a.participants.size||String(a.label).localeCompare(String(b.label),'pt'));
+  const currentEvent=window.seasonCompareEvent?.value;
+  const eventKey=groups.has(currentEvent)?currentEvent:eventGroups[0]?.key||'';
+  if(window.seasonCompareEvent)seasonCompareEvent.innerHTML=eventGroups.map(g=>`<option value="${escAttr(g.key)}" ${g.key===eventKey?'selected':''}>${esc(g.label)} · ${g.participants.size} atleta${g.participants.size===1?'':'s'}</option>`).join('')||'<option value="">Sem prova comum</option>';
+  if(selected.length<2||!eventKey){seasonComparisonChart.innerHTML='<div class="comparisonEmpty">Escolhe pelo menos dois atletas com tempos para os comparar.</div>';return}
+  const [eventName,course]=eventKey.split('|'),series=selected.map(bucket=>({bucket,swims:seasonAthleteSwims(bucket).filter(s=>s.eventName===eventName&&s.course===course).sort((a,b)=>String(a.competition?.competition?.dateStart||'').localeCompare(String(b.competition?.competition?.dateStart||'')))})).filter(s=>s.swims.length);
+  if(series.length<2){seasonComparisonChart.innerHTML='<div class="comparisonEmpty">Estes atletas ainda não têm dois históricos para comparar nesta prova.</div>';return}
+  const meets=new Map();series.flatMap(s=>s.swims).forEach(swim=>meets.set(swim.competitionId,swim));
+  const timeline=[...meets.values()].sort((a,b)=>String(a.competition?.competition?.dateStart||'').localeCompare(String(b.competition?.competition?.dateStart||'')));
+  const meetIndex=new Map(timeline.map((s,i)=>[s.competitionId,i]));
+  const forecastIndex=timeline.length;
+  const preparedSeries=series.map(item=>({...item,regression:seasonTrendRegression(item.swims.map(swim=>swim.seconds))}));
+  const values=preparedSeries.flatMap(item=>[
+    ...item.swims.map(swim=>swim.seconds),
+    item.regression.forecast,
+    item.regression.forecastLow,
+    item.regression.forecastHigh
+  ].filter(value=>value!=null));
+  const width=1040,height=280,left=62,right=22,top=22,bottom=66,plotW=width-left-right,plotH=height-top-bottom,rawMin=Math.min(...values),rawMax=Math.max(...values),spread=Math.max(1,rawMax-rawMin),min=rawMin-spread*.15,max=rawMax+spread*.15;
+  const pointCount=timeline.length+1;
+  const x=i=>pointCount<2?left+plotW/2:left+(i/(pointCount-1))*plotW,y=v=>top+((v-min)/(max-min))*plotH,colors=['#c8102e','#2357c6','#138a43','#8a4ea3'];
+  const ticks=[0,.25,.5,.75,1].map(part=>min+(max-min)*part),grids=ticks.map(v=>`<line class="chartGridLine" x1="${left}" x2="${width-right}" y1="${y(v)}" y2="${y(v)}"/><text class="chartAxisText" x="${left-8}" y="${y(v)+3}" text-anchor="end">${esc(seasonTrendTime(v))}</text>`).join('');
+  const lines=preparedSeries.map((s,idx)=>{
+    const color=colors[idx];
+    const points=s.swims.map(swim=>({index:meetIndex.get(swim.competitionId),value:swim.seconds,swim}));
+    const actualPath=points.length>1?`<path class="chartComparisonLine" stroke="${color}" d="${seasonTrendSeriesPath(points,x,y)}"/>`:'';
+    const actualSegments=points.slice(1).map((point,index)=>{const start=points[index];return `<line class="comparisonHitLine" tabindex="0" role="img" x1="${x(start.index)}" y1="${y(start.value)}" x2="${x(point.index)}" y2="${y(point.value)}" data-kind="segment" data-athlete="${escAttr(s.bucket.label)}" data-series="Realizado" data-start-event="${escAttr(start.swim.competitionName)}" data-start-date="${escAttr(start.swim.date)}" data-start-time="${escAttr(seasonTrendTime(start.value))}" data-end-event="${escAttr(point.swim.competitionName)}" data-end-date="${escAttr(point.swim.date)}" data-end-time="${escAttr(seasonTrendTime(point.value))}" onmouseenter="showSeasonComparisonTooltip(event,this)" onmousemove="moveSeasonComparisonTooltip(event,this)" onmouseleave="hideSeasonComparisonTooltip()" onfocus="showSeasonComparisonTooltip(event,this)" onblur="hideSeasonComparisonTooltip()"></line>`}).join('');
+    const actualDots=points.map(point=>`<g class="comparisonPoint" tabindex="0" role="img" data-kind="point" data-athlete="${escAttr(s.bucket.label)}" data-event="${escAttr(point.swim.competitionName)}" data-date="${escAttr(point.swim.date)}" data-actual="${escAttr(seasonTrendTime(point.value))}" onmouseenter="showSeasonComparisonTooltip(event,this)" onmousemove="moveSeasonComparisonTooltip(event,this)" onmouseleave="hideSeasonComparisonTooltip()" onfocus="showSeasonComparisonTooltip(event,this)" onblur="hideSeasonComparisonTooltip()"><circle class="chartComparisonDot" fill="${color}" cx="${x(point.index)}" cy="${y(point.value)}" r="5"></circle></g>`).join('');
+    const lastPoint=points.at(-1),forecast=s.regression.forecast;
+    const forecastGraphic=lastPoint&&forecast!=null?`<path class="chartComparisonExpected" stroke="${color}" d="M ${x(lastPoint.index)} ${y(lastPoint.value)} L ${x(forecastIndex)} ${y(forecast)}"/><line class="comparisonForecastRange" stroke="${color}" x1="${x(forecastIndex)}" x2="${x(forecastIndex)}" y1="${y(s.regression.forecastLow)}" y2="${y(s.regression.forecastHigh)}"/><g class="comparisonPoint" tabindex="0" role="img" data-kind="forecast" data-athlete="${escAttr(s.bucket.label)}" data-estimate="${escAttr(seasonTrendTime(forecast))}" data-low="${escAttr(seasonTrendTime(s.regression.forecastLow))}" data-high="${escAttr(seasonTrendTime(s.regression.forecastHigh))}" onmouseenter="showSeasonComparisonTooltip(event,this)" onmousemove="moveSeasonComparisonTooltip(event,this)" onmouseleave="hideSeasonComparisonTooltip()" onfocus="showSeasonComparisonTooltip(event,this)" onblur="hideSeasonComparisonTooltip()"><circle class="chartComparisonExpectedDot" stroke="${color}" cx="${x(forecastIndex)}" cy="${y(forecast)}" r="5"></circle></g><line class="comparisonHitLine" tabindex="0" role="img" x1="${x(lastPoint.index)}" y1="${y(lastPoint.value)}" x2="${x(forecastIndex)}" y2="${y(forecast)}" data-kind="forecast" data-athlete="${escAttr(s.bucket.label)}" data-estimate="${escAttr(seasonTrendTime(forecast))}" data-low="${escAttr(seasonTrendTime(s.regression.forecastLow))}" data-high="${escAttr(seasonTrendTime(s.regression.forecastHigh))}" onmouseenter="showSeasonComparisonTooltip(event,this)" onmousemove="moveSeasonComparisonTooltip(event,this)" onmouseleave="hideSeasonComparisonTooltip()" onfocus="showSeasonComparisonTooltip(event,this)" onblur="hideSeasonComparisonTooltip()"></line>`:'';
+    return actualPath+actualSegments+actualDots+forecastGraphic;
+  }).join('');
+  const labels=timeline.map((swim,index)=>`<text class="chartEventText" x="${x(index)}" y="${height-30}" text-anchor="middle"><tspan x="${x(index)}">${esc(seasonShortLabel(swim.competitionName,14))}</tspan><tspan x="${x(index)}" dy="12">${esc(seasonShortLabel(swim.date,11))}</tspan></text>`).join('')+`<text class="chartEventText" x="${x(forecastIndex)}" y="${height-30}" text-anchor="middle"><tspan x="${x(forecastIndex)}">Próxima</tspan><tspan x="${x(forecastIndex)}" dy="12">estimativa</tspan></text>`;
+  seasonComparisonChart.innerHTML=`<svg viewBox="0 0 ${width} ${height}" role="img" aria-label="Comparação de atletas em ${esc(eventName)} ${esc(course)}">${grids}${lines}${labels}</svg><div id="seasonComparisonTooltip" class="trendTooltip noPrint" role="tooltip"></div><div class="comparisonLegend">${preparedSeries.map((s,i)=>`<span><i style="background:${colors[i]}"></i>${esc(s.bucket.label)}</span>`).join('')}<span><i class="modeSolid"></i>Realizado</span><span><i class="modeExpected"></i>Próxima estimativa</span></div>`;
+}
+function renderSeasonComparisonFromControls(){renderSeasonComparison([...collectSeasonMetrics().byAthlete.values()])}
+function positionSeasonComparisonTooltip(ev,target){
+  const tooltip=document.getElementById('seasonComparisonTooltip');
+  const chart=document.getElementById('seasonComparisonChart');
+  if(!tooltip||!chart||!target)return;
+  const chartRect=chart.getBoundingClientRect(),targetRect=target.getBoundingClientRect();
+  const clientX=Number.isFinite(ev?.clientX)&&ev.clientX>0?ev.clientX:targetRect.left+targetRect.width/2;
+  const clientY=Number.isFinite(ev?.clientY)&&ev.clientY>0?ev.clientY:targetRect.top;
+  const preferredLeft=clientX-chartRect.left+10,preferredTop=clientY-chartRect.top-tooltip.offsetHeight-10;
+  tooltip.style.left=Math.max(4,Math.min(chart.clientWidth-tooltip.offsetWidth-4,preferredLeft))+'px';
+  tooltip.style.top=Math.max(4,preferredTop<4?clientY-chartRect.top+10:preferredTop)+'px';
+}
+function showSeasonComparisonTooltip(ev,target){
+  const tooltip=document.getElementById('seasonComparisonTooltip');
+  if(!tooltip||!target)return;
+  if(target.dataset.kind==='forecast'){
+    tooltip.innerHTML=`<strong>${esc(target.dataset.athlete||'Atleta')} · Próxima estimativa</strong><span><b>Tempo previsto</b>${esc(target.dataset.estimate||'—')}</span><span><b>Intervalo</b>${esc(target.dataset.low||'—')} – ${esc(target.dataset.high||'—')}</span>`;
+  }else if(target.dataset.kind==='segment'){
+    tooltip.innerHTML=`<strong>${esc(target.dataset.athlete||'Atleta')} · ${esc(target.dataset.series||'Tempo')}</strong><span><b>${esc(target.dataset.startEvent||'Evento')}</b>${esc(target.dataset.startDate||'—')} · ${esc(target.dataset.startTime||'—')}</span><span><b>${esc(target.dataset.endEvent||'Evento')}</b>${esc(target.dataset.endDate||'—')} · ${esc(target.dataset.endTime||'—')}</span>`;
+  }else{
+    tooltip.innerHTML=`<strong>${esc(target.dataset.athlete||'Atleta')}</strong><span><b>Evento</b>${esc(target.dataset.event||'—')}</span><span><b>Data</b>${esc(target.dataset.date||'—')}</span><span><b>Realizado</b>${esc(target.dataset.actual||'—')}</span>`;
+  }
+  tooltip.classList.add('visible');
+  positionSeasonComparisonTooltip(ev,target);
+}
+function moveSeasonComparisonTooltip(ev,target){if(document.getElementById('seasonComparisonTooltip')?.classList.contains('visible'))positionSeasonComparisonTooltip(ev,target)}
+function hideSeasonComparisonTooltip(){document.getElementById('seasonComparisonTooltip')?.classList.remove('visible')}
+function seasonRateNumber(bucket){return bucket?.valid?bucket.good/bucket.valid*100:0}
+function seasonCompletionNumber(bucket){return bucket?.total?bucket.valid/bucket.total*100:0}
+function seasonSortedCompetitions(rows){
+  return [...rows].sort((a,b)=>String(a.competition?.competition?.dateStart||'').localeCompare(String(b.competition?.competition?.dateStart||''))||String(a.label).localeCompare(String(b.label),'pt'));
+}
+function seasonShortLabel(value,max=14){
+  const text=String(value||'—').trim();
+  return text.length>max?text.slice(0,max-1)+'…':text;
+}
+function seasonSvgEmpty(message){return `<div class="empty">${esc(message)}</div>`}
+function seasonTrendTime(seconds){
+  if(seconds==null||!Number.isFinite(seconds))return '—';
+  if(seconds<60)return seconds.toFixed(2).replace('.',',');
+  return formatRelayTime(seconds);
+}
+function seasonTrendRegression(values){
+  if(values.length<2)return {slope:0,intercept:values[0]||0,forecast:null,forecastLow:null,forecastHigh:null};
+  const meanX=(values.length-1)/2;
+  const meanY=values.reduce((sum,value)=>sum+value,0)/values.length;
+  let numerator=0,denominator=0;
+  values.forEach((value,index)=>{numerator+=(index-meanX)*(value-meanY);denominator+=(index-meanX)**2});
+  const slope=denominator?numerator/denominator:0;
+  const intercept=meanY-slope*meanX;
+  const raw=intercept+slope*values.length;
+  const low=Math.min(...values)*.8,high=Math.max(...values)*1.2;
+  const forecast=Math.max(low,Math.min(high,raw));
+  const residuals=values.map((value,index)=>value-(intercept+slope*index));
+  const residualSpread=Math.sqrt(residuals.reduce((sum,value)=>sum+value*value,0)/Math.max(1,values.length-2));
+  const margin=values.length===2?Math.max(1,Math.abs(slope)*.75):Math.max(.3,residualSpread*1.5);
+  return {slope,intercept,forecast,forecastLow:Math.max(0,forecast-margin),forecastHigh:forecast+margin,margin};
+}
+function seasonTrendSeriesPath(points,x,y){
+  return points.map((point,index)=>`${index?'L':'M'} ${x(point.index).toFixed(1)} ${y(point.value).toFixed(1)}`).join(' ');
+}
+function renderSeasonTrendChart(rows){
+  if(!window.seasonTrendChart||!window.seasonTrendAthleteSelect||!window.seasonTrendEventSelect)return;
+  const athletes=rows.filter(bucket=>seasonAthleteSwims(bucket).length).sort((a,b)=>String(a.label).localeCompare(String(b.label),'pt'));
+  if(!athletes.length){seasonTrendAthleteSelect.innerHTML='';seasonTrendEventSelect.innerHTML='';seasonTrendChart.innerHTML=seasonSvgEmpty('Ainda não existem tempos válidos para criar uma tendência.');return}
+  const currentAthlete=seasonTrendAthleteSelect.value;
+  const preferredAthlete=window.seasonAthleteSelect?.value||'';
+  const athleteKey=athletes.some(b=>b.key===currentAthlete)?currentAthlete:(athletes.some(b=>b.key===preferredAthlete)?preferredAthlete:[...athletes].sort((a,b)=>b.valid-a.valid)[0].key);
+  seasonTrendAthleteSelect.innerHTML=athletes.map(bucket=>`<option value="${escAttr(bucket.key)}" ${bucket.key===athleteKey?'selected':''}>${esc(bucket.label)}</option>`).join('');
+  const bucket=athletes.find(item=>item.key===athleteKey)||athletes[0];
+  const eventGroups=new Map();
+  seasonAthleteSwims(bucket).forEach(swim=>{
+    const key=`${swim.eventName}||${swim.course}`;
+    if(!eventGroups.has(key))eventGroups.set(key,{key,label:`${swim.eventName} · ${swim.course}`,eventName:swim.eventName,course:swim.course,swims:[]});
+    eventGroups.get(key).swims.push(swim);
+  });
+  const groups=[...eventGroups.values()].sort((a,b)=>b.swims.length-a.swims.length||eventOrderValue(a.swims[0]?.event)-eventOrderValue(b.swims[0]?.event)||String(a.label).localeCompare(String(b.label),'pt'));
+  const currentEvent=seasonTrendEventSelect.value;
+  const eventKey=eventGroups.has(currentEvent)?currentEvent:groups[0]?.key;
+  seasonTrendEventSelect.innerHTML=groups.map(group=>`<option value="${escAttr(group.key)}" ${group.key===eventKey?'selected':''}>${esc(group.label)} (${group.swims.length})</option>`).join('');
+  const group=eventGroups.get(eventKey);
+  if(!group){seasonTrendChart.innerHTML=seasonSvgEmpty('Este atleta ainda não tem resultados nesta prova.');return}
+  const swims=[...group.swims].sort((a,b)=>String(a.competition?.competition?.dateStart||'').localeCompare(String(b.competition?.competition?.dateStart||''))||String(a.competitionName).localeCompare(String(b.competitionName),'pt'));
+  const actual=swims.map(swim=>swim.seconds);
+  const expected=swims.map(swim=>getReferenceTime(swim.event));
+  const regression=seasonTrendRegression(actual);
+  const hasForecast=regression.forecast!=null;
+  const pointCount=swims.length+(hasForecast?1:0);
+  const width=1040,height=300,left=62,right=22,top=22,bottom=74,plotW=width-left-right,plotH=height-top-bottom;
+  const x=index=>pointCount===1?left+plotW/2:left+(index/(pointCount-1))*plotW;
+  const scaleValues=[...actual,...expected.filter(value=>value!=null),...(hasForecast?[regression.forecast,regression.forecastLow,regression.forecastHigh]:[])];
+  const rawMin=Math.min(...scaleValues),rawMax=Math.max(...scaleValues),spread=Math.max(1,rawMax-rawMin),min=rawMin-spread*.18,max=rawMax+spread*.18;
+  const y=value=>top+((value-min)/(max-min))*plotH;
+  const ticks=[0,.25,.5,.75,1].map(part=>min+(max-min)*part);
+  const grids=ticks.map(value=>`<line class="chartGridLine" x1="${left}" x2="${width-right}" y1="${y(value)}" y2="${y(value)}"/><text class="chartAxisText" x="${left-8}" y="${y(value)+3}" text-anchor="end">${esc(seasonTrendTime(value))}</text>`).join('');
+  const actualPoints=actual.map((value,index)=>({index,value}));
+  const expectedPoints=expected.map((value,index)=>({index,value})).filter(point=>point.value!=null);
+  const actualSegments=swims.slice(1).map((swim,index)=>{
+    const start=swims[index],end=swim;
+    return `<line class="trendHitLine" tabindex="0" role="button" aria-label="${escAttr(`${start.competitionName}, ${start.date}, ${seasonTrendTime(start.seconds)} até ${end.competitionName}, ${end.date}, ${seasonTrendTime(end.seconds)}`)}" x1="${x(index)}" y1="${y(start.seconds)}" x2="${x(index+1)}" y2="${y(end.seconds)}" data-kind="segment" data-athlete-key="${escAttr(bucket.key)}" data-competition-id="${escAttr(end.competitionId)}" data-start-event="${escAttr(start.competitionName)}" data-start-date="${escAttr(start.date)}" data-start-time="${escAttr(seasonTrendTime(start.seconds))}" data-end-event="${escAttr(end.competitionName)}" data-end-date="${escAttr(end.date)}" data-end-time="${escAttr(seasonTrendTime(end.seconds))}" onmouseenter="showSeasonTrendTooltip(event,this)" onmousemove="moveSeasonTrendTooltip(event,this)" onmouseleave="hideSeasonTrendTooltip()" onfocus="showSeasonTrendTooltip(event,this)" onblur="hideSeasonTrendTooltip()" onclick="openSeasonAthleteFromTrend('${escAttr(bucket.key)}','${escAttr(end.competitionId)}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openSeasonAthleteFromTrend('${escAttr(bucket.key)}','${escAttr(end.competitionId)}')}"></line>`;
+  }).join('');
+  const expectedSegments=swims.slice(1).map((swim,index)=>{
+    if(expected[index]==null||expected[index+1]==null)return '';
+    const start=swims[index],end=swim;
+    return `<line class="trendHitLine" tabindex="0" role="img" aria-label="${escAttr(`Referência ${seasonTrendTime(expected[index])} até ${seasonTrendTime(expected[index+1])}`)}" x1="${x(index)}" y1="${y(expected[index])}" x2="${x(index+1)}" y2="${y(expected[index+1])}" data-kind="referenceSegment" data-start-event="${escAttr(start.competitionName)}" data-start-date="${escAttr(start.date)}" data-start-time="${escAttr(seasonTrendTime(expected[index]))}" data-end-event="${escAttr(end.competitionName)}" data-end-date="${escAttr(end.date)}" data-end-time="${escAttr(seasonTrendTime(expected[index+1]))}" onmouseenter="showSeasonTrendTooltip(event,this)" onmousemove="moveSeasonTrendTooltip(event,this)" onmouseleave="hideSeasonTrendTooltip()" onfocus="showSeasonTrendTooltip(event,this)" onblur="hideSeasonTrendTooltip()"></line>`;
+  }).join('');
+  const actualDots=swims.map((swim,index)=>`<g class="trendPoint" tabindex="0" role="button" aria-label="${escAttr(`${swim.competitionName}, ${swim.date}, realizado ${seasonTrendTime(swim.seconds)}, referência ${seasonTrendTime(expected[index])}`)}" data-kind="point" data-athlete-key="${escAttr(bucket.key)}" data-competition-id="${escAttr(swim.competitionId)}" data-event="${escAttr(swim.competitionName)}" data-date="${escAttr(swim.date)}" data-actual="${escAttr(seasonTrendTime(swim.seconds))}" data-reference="${escAttr(seasonTrendTime(expected[index]))}" onmouseenter="showSeasonTrendTooltip(event,this)" onmousemove="moveSeasonTrendTooltip(event,this)" onmouseleave="hideSeasonTrendTooltip()" onfocus="showSeasonTrendTooltip(event,this)" onblur="hideSeasonTrendTooltip()" onclick="openSeasonAthleteFromTrend('${escAttr(bucket.key)}','${escAttr(swim.competitionId)}')" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openSeasonAthleteFromTrend('${escAttr(bucket.key)}','${escAttr(swim.competitionId)}')}"><circle class="chartDotGood" cx="${x(index)}" cy="${y(swim.seconds)}" r="5"></circle></g>`).join('');
+  const expectedDots=swims.map((swim,index)=>expected[index]==null?'':`<g class="trendPoint" tabindex="0" role="button" aria-label="${escAttr(`${swim.competitionName}, ${swim.date}, realizado ${seasonTrendTime(swim.seconds)}, referência ${seasonTrendTime(expected[index])}`)}" data-kind="reference" data-athlete-key="${escAttr(bucket.key)}" data-competition-id="${escAttr(swim.competitionId)}" data-event="${escAttr(swim.competitionName)}" data-date="${escAttr(swim.date)}" data-actual="${escAttr(seasonTrendTime(swim.seconds))}" data-reference="${escAttr(seasonTrendTime(expected[index]))}" onmouseenter="showSeasonTrendTooltip(event,this)" onmousemove="moveSeasonTrendTooltip(event,this)" onmouseleave="hideSeasonTrendTooltip()" onfocus="showSeasonTrendTooltip(event,this)" onblur="hideSeasonTrendTooltip()" onclick="openSeasonAthleteFromTrend('${escAttr(bucket.key)}','${escAttr(swim.competitionId)}')"><circle class="chartDotComplete" cx="${x(index)}" cy="${y(expected[index])}" r="4"></circle></g>`).join('');
+  const labels=swims.map((swim,index)=>`<text class="chartEventText" x="${x(index)}" y="${height-34}" text-anchor="middle"><tspan x="${x(index)}">${esc(seasonShortLabel(swim.competitionName,13))}</tspan><tspan x="${x(index)}" dy="12">${esc(seasonShortLabel(swim.date,12))}</tspan></text>`).join('')+(hasForecast?`<text class="chartEventText" x="${x(swims.length)}" y="${height-34}" text-anchor="middle"><tspan x="${x(swims.length)}">Próximo</tspan><tspan x="${x(swims.length)}" dy="12">estimativa</tspan></text>`:'');
+  const forecastLine=hasForecast?`<path class="chartLineForecast" d="M ${x(swims.length-1)} ${y(actual.at(-1))} L ${x(swims.length)} ${y(regression.forecast)}"/><line class="chartForecastRange" x1="${x(swims.length)}" x2="${x(swims.length)}" y1="${y(regression.forecastLow)}" y2="${y(regression.forecastHigh)}"/><line class="chartForecastRange" x1="${x(swims.length)-5}" x2="${x(swims.length)+5}" y1="${y(regression.forecastLow)}" y2="${y(regression.forecastLow)}"/><line class="chartForecastRange" x1="${x(swims.length)-5}" x2="${x(swims.length)+5}" y1="${y(regression.forecastHigh)}" y2="${y(regression.forecastHigh)}"/><g class="trendPoint" tabindex="0" role="img" aria-label="${escAttr(`Estimativa ${seasonTrendTime(regression.forecast)}, intervalo ${seasonTrendTime(regression.forecastLow)} a ${seasonTrendTime(regression.forecastHigh)}`)}" data-kind="forecast" data-estimate="${escAttr(seasonTrendTime(regression.forecast))}" data-low="${escAttr(seasonTrendTime(regression.forecastLow))}" data-high="${escAttr(seasonTrendTime(regression.forecastHigh))}" onmouseenter="showSeasonTrendTooltip(event,this)" onmousemove="moveSeasonTrendTooltip(event,this)" onmouseleave="hideSeasonTrendTooltip()" onfocus="showSeasonTrendTooltip(event,this)" onblur="hideSeasonTrendTooltip()"><circle class="chartDotForecast" cx="${x(swims.length)}" cy="${y(regression.forecast)}" r="6"></circle></g>`:'';
+  const latest=actual.at(-1),latestExpected=expected.at(-1),latestGap=latestExpected==null?null:latest-latestExpected;
+  const curve=actual.length<2?'Amostra curta':(regression.slope<-.1?'A melhorar':(regression.slope>.1?'A perder ritmo':'Estável'));
+  const curveClass=regression.slope<=.1?'good':'warning';
+  const historyRows=swims.map((swim,index)=>{const ref=expected[index],diff=ref==null?null:swim.seconds-ref;return `<tr><td>${esc(swim.competitionName)}</td><td>${esc(swim.date)}</td><td><b>${seasonTrendTime(swim.seconds)}</b></td><td>${seasonTrendTime(ref)}</td><td class="${diff==null?'neutral':(diff<=0?'good':'bad')}">${diff==null?'—':formatDiff(diff)}</td></tr>`}).join('');
+  seasonTrendChart.innerHTML=`<svg viewBox="0 0 ${width} ${height}" role="img" aria-label="Tendência de ${esc(bucket.label)} na prova ${esc(group.label)}">${grids}<line class="chartAxisLine" x1="${left}" x2="${width-right}" y1="${top+plotH}" y2="${top+plotH}"/><path class="chartLineGood" d="${seasonTrendSeriesPath(actualPoints,x,y)}"/>${expectedPoints.length>1?`<path class="chartLineComplete" d="${seasonTrendSeriesPath(expectedPoints,x,y)}"/>`:''}${actualSegments}${expectedSegments}${actualDots}${expectedDots}${forecastLine}${labels}</svg><div id="seasonTrendTooltip" class="trendTooltip noPrint" role="tooltip"></div><div class="chartLegendInline"><span><i></i>Tempo realizado</span><span><i class="dashed"></i>Referência esperada</span><span><i class="forecast"></i>Estimativa</span></div><div class="trendSummary"><div class="trendStat"><span>Último tempo</span><b>${seasonTrendTime(latest)}</b></div><div class="trendStat"><span>Referência</span><b>${seasonTrendTime(latestExpected)}</b></div><div class="trendStat ${curveClass}"><span>Direção da curva</span><b>${curve}</b></div><div class="trendStat"><span>Próxima estimativa</span><b>${hasForecast?`${seasonTrendTime(regression.forecastLow)} – ${seasonTrendTime(regression.forecastHigh)}`:'—'}</b></div></div><div class="trendHistory"><table><thead><tr><th>Evento</th><th>Data</th><th>Realizado</th><th>Esperado</th><th>Dif.</th></tr></thead><tbody>${historyRows}</tbody></table></div><p class="trendNote">${latestGap==null?'O último resultado não tem referência para comparação.':`No último evento ficou ${seasonTrendTime(Math.abs(latestGap))} ${latestGap<=0?'abaixo':'acima'} da referência.`} ${actual.length<2?'São necessários pelo menos dois resultados para estimar a evolução.':`O intervalo usa a tendência e a variação dos ${actual.length} resultados disponíveis; não é uma previsão garantida.`}</p>`;
+}
+function changeSeasonTrendAthlete(){
+  if(window.seasonTrendEventSelect)seasonTrendEventSelect.innerHTML='';
+  const data=collectSeasonMetrics();
+  renderSeasonTrendChart([...data.byAthlete.values()]);
+}
+function changeSeasonTrendEvent(){
+  const data=collectSeasonMetrics();
+  renderSeasonTrendChart([...data.byAthlete.values()]);
+}
+function positionSeasonTrendTooltip(ev,target){
+  const tooltip=document.getElementById('seasonTrendTooltip');
+  const chart=document.getElementById('seasonTrendChart');
+  if(!tooltip||!chart||!target)return;
+  const chartRect=chart.getBoundingClientRect(),targetRect=target.getBoundingClientRect();
+  const clientX=Number.isFinite(ev?.clientX)&&ev.clientX>0?ev.clientX:targetRect.left+targetRect.width/2;
+  const clientY=Number.isFinite(ev?.clientY)&&ev.clientY>0?ev.clientY:targetRect.top;
+  const preferredLeft=clientX-chartRect.left+10;
+  const preferredTop=clientY-chartRect.top-tooltip.offsetHeight-10;
+  tooltip.style.left=Math.max(4,Math.min(chart.clientWidth-tooltip.offsetWidth-4,preferredLeft))+'px';
+  tooltip.style.top=Math.max(4,preferredTop<4?clientY-chartRect.top+10:preferredTop)+'px';
+}
+function showSeasonTrendTooltip(ev,target){
+  const tooltip=document.getElementById('seasonTrendTooltip');
+  if(!tooltip||!target)return;
+  if(target.dataset.kind==='segment'||target.dataset.kind==='referenceSegment'){
+    const heading=target.dataset.kind==='referenceSegment'?'Referência entre eventos':'Evolução entre resultados';
+    tooltip.innerHTML=`<strong>${heading}</strong><span><b>${esc(target.dataset.startEvent||'Evento')}</b>${esc(target.dataset.startDate||'—')} · ${esc(target.dataset.startTime||'—')}</span><span><b>${esc(target.dataset.endEvent||'Evento')}</b>${esc(target.dataset.endDate||'—')} · ${esc(target.dataset.endTime||'—')}</span>`;
+  }else if(target.dataset.kind==='forecast'){
+    tooltip.innerHTML=`<strong>Próxima estimativa</strong><span><b>Tempo central</b>${esc(target.dataset.estimate||'—')}</span><span><b>Intervalo</b>${esc(target.dataset.low||'—')} – ${esc(target.dataset.high||'—')}</span>`;
+  }else{
+    tooltip.innerHTML=`<strong>${esc(target.dataset.event||'Evento')}</strong><span><b>Data</b>${esc(target.dataset.date||'—')}</span><span><b>Realizado</b>${esc(target.dataset.actual||'—')}</span><span><b>Referência</b>${esc(target.dataset.reference||'—')}</span><span><b>Abrir</b>Detalhe individual</span>`;
+  }
+  tooltip.classList.add('visible');
+  positionSeasonTrendTooltip(ev,target);
+}
+function moveSeasonTrendTooltip(ev,target){if(document.getElementById('seasonTrendTooltip')?.classList.contains('visible'))positionSeasonTrendTooltip(ev,target)}
+function hideSeasonTrendTooltip(){document.getElementById('seasonTrendTooltip')?.classList.remove('visible')}
+function openSeasonAthleteFromTrend(key,competitionId){
+  const bucket=selectedSeasonAthleteBucket(key);
+  if(!bucket)return;
+  if(window.seasonAthleteSelect)seasonAthleteSelect.value=key;
+  renderSeasonAthleteDetail(bucket);
+  renderSeasonAthleteDrill(bucket,'meet',competitionId);
+  const detail=document.getElementById('seasonAthleteDetailBody');
+  if(detail)detail.scrollIntoView({behavior:'smooth',block:'start'});
+}
+function renderSeasonScatterChart(rows){
+  if(!window.seasonScatterChart)return;
+  const filters=currentSeasonMetricFilters();
+  const data=rows.filter(b=>b.label && b.valid>=filters.minValid);
+  const seenNames=new Set(data.map(bucket=>canonicalNameKey(bucket.label)));
+  (state.database||[]).forEach(athlete=>{
+    if(filters.minValid>0 || !seasonAthletePassesFilters(athlete,filters))return;
+    const nameKey=canonicalNameKey(athlete.name);
+    if(!nameKey||seenNames.has(nameKey))return;
+    data.push(seasonBucket({key:athlete.id||nameKey,label:athlete.name||'Sem nome',esc:normalizeEscValue(athlete.esc),gender:athleteGender(athlete),scatterSynthetic:true}));
+    seenNames.add(nameKey);
+  });
+  if(!data.length){seasonScatterChart.innerHTML=seasonSvgEmpty('Ainda não existem atletas para comparar.');return}
+  const width=1040,height=310,left=52,right=24,top=22,bottom=45,plotW=width-left-right,plotH=height-top-bottom;
+  const maxValid=50,yMax=120;
+  const x=v=>left+(Math.max(0,Math.min(maxValid,v))/maxValid)*plotW;
+  const y=v=>top+plotH-(Math.max(0,Math.min(yMax,v))/yMax)*plotH;
+  const active=data.filter(bucket=>bucket.valid>0);
+  const avgValid=active.length?active.reduce((sum,b)=>sum+b.valid,0)/active.length:0;
+  const avgRate=active.length?active.reduce((sum,b)=>sum+seasonRateNumber(b),0)/active.length:0;
+  const colors={A:'#c8102e',B:'#2357c6',C:'#138a43'};
+  const labels=new Set([...active].sort((a,b)=>(b.valid*seasonRateNumber(b))-(a.valid*seasonRateNumber(a))).slice(0,6).map(b=>b.key));
+  const selected=window.seasonAthleteSelect?.value||'';
+  const xTicks=[0,10,20,30,40,50],yTicks=[0,25,50,75,100,120];
+  const grids=yTicks.map(v=>`<line class="chartGridLine" x1="${left}" x2="${width-right}" y1="${y(v)}" y2="${y(v)}"/><text class="chartAxisText" x="${left-8}" y="${y(v)+3}" text-anchor="end">${v}%</text>`).join('')+xTicks.map(v=>`<line class="chartGridLine" x1="${x(v)}" x2="${x(v)}" y1="${top}" y2="${top+plotH}"/><text class="chartAxisText" x="${x(v)}" y="${height-18}" text-anchor="middle">${v}</text>`).join('');
+  const overlaps=new Map();
+  const positioned=data.map(b=>{
+    const rate=seasonRateNumber(b),collisionKey=`${b.valid}|${rate.toFixed(2)}`,occurrence=overlaps.get(collisionKey)||0;
+    overlaps.set(collisionKey,occurrence+1);
+    const angle=(occurrence%8)*(Math.PI/4),ring=occurrence?4+Math.floor((occurrence-1)/8)*4:0;
+    return {b,rate,cx:Math.max(left+3,Math.min(width-right-3,x(b.valid)+Math.cos(angle)*ring)),cy:Math.max(top+3,Math.min(top+plotH-3,y(rate)+Math.sin(angle)*ring))};
+  });
+  const dots=positioned.map(({b,rate,cx,cy})=>{
+    const r=b.scatterSynthetic?4.6:Math.max(4.8,Math.min(6.8,4.3+Math.sqrt(b.valid)*.3));
+    const label=labels.has(b.key)?`<text class="chartScatterLabel" x="${cx+9}" y="${cy-8}">${esc(seasonShortLabel(b.label,18))}</text>`:'';
+    const group=`${b.gender==='F'?'Feminino':'Masculino'} ${b.esc}`;
+    const canOpen=!b.scatterSynthetic&&b.total>0;
+    return `<g class="scatterPoint" role="${canOpen?'button':'img'}" tabindex="0" aria-label="${escAttr(`${b.label}, ${group}, ${b.valid} provas válidas, ${seasonRateText(b)} de melhoria`)}" data-name="${escAttr(b.label)}" data-group="${escAttr(group)}" data-valid="${b.valid}" data-rate="${escAttr(seasonRateText(b))}" data-average="${escAttr(seasonAverageText(b))}" onmouseenter="showSeasonScatterTooltip(event,this)" onmousemove="moveSeasonScatterTooltip(event,this)" onmouseleave="hideSeasonScatterTooltip()" onfocus="showSeasonScatterTooltip(event,this)" onblur="hideSeasonScatterTooltip()" ${canOpen?`onclick="selectSeasonAthlete('${escAttr(b.key)}')"`:''}><circle class="chartScatterDot ${b.key===selected?'selected':''}" cx="${cx}" cy="${cy}" r="${r}" fill="${colors[b.esc]||'#555'}"></circle>${label}</g>`;
+  }).join('');
+  seasonScatterChart.innerHTML=`<svg viewBox="0 0 ${width} ${height}" role="img" aria-label="Relação entre o número de provas válidas e a taxa de melhoria de cada atleta">${grids}<line class="chartAverageLine" x1="${x(avgValid)}" x2="${x(avgValid)}" y1="${top}" y2="${top+plotH}"/><line class="chartAverageLine" x1="${left}" x2="${width-right}" y1="${y(avgRate)}" y2="${y(avgRate)}"/>${dots}<text class="chartAxisText" x="${left+plotW/2}" y="${height-2}" text-anchor="middle">Provas válidas</text></svg><div id="seasonScatterTooltip" class="scatterTooltip noPrint" role="tooltip"></div><div class="chartLegendInline"><span><i class="dotA"></i>A</span><span><i class="dotB"></i>B</span><span><i class="dotC"></i>C</span><span>Linha tracejada: média da equipa</span></div>`;
+}
+function positionSeasonScatterTooltip(ev,target){
+  const tooltip=document.getElementById('seasonScatterTooltip');
+  const chart=document.getElementById('seasonScatterChart');
+  if(!tooltip||!chart||!target)return;
+  const chartRect=chart.getBoundingClientRect(),pointRect=target.getBoundingClientRect();
+  const clientX=Number.isFinite(ev?.clientX)&&ev.clientX>0?ev.clientX:pointRect.left+pointRect.width/2;
+  const clientY=Number.isFinite(ev?.clientY)&&ev.clientY>0?ev.clientY:pointRect.top;
+  const preferredLeft=clientX-chartRect.left+10;
+  const preferredTop=clientY-chartRect.top-tooltip.offsetHeight-10;
+  tooltip.style.left=Math.max(4,Math.min(chart.clientWidth-tooltip.offsetWidth-4,preferredLeft))+'px';
+  tooltip.style.top=Math.max(4,preferredTop<4?clientY-chartRect.top+10:preferredTop)+'px';
+}
+function showSeasonScatterTooltip(ev,target){
+  const tooltip=document.getElementById('seasonScatterTooltip');
+  if(!tooltip||!target)return;
+  tooltip.innerHTML=`<strong>${esc(target.dataset.name||'Atleta')}</strong><span><b>Grupo</b>${esc(target.dataset.group||'—')}</span><span><b>Provas válidas</b>${esc(target.dataset.valid||'0')}</span><span><b>Melhorias</b>${esc(target.dataset.rate||'0,0%')}</span><span><b>Média</b>${esc(target.dataset.average||'—')}</span>`;
+  tooltip.classList.add('visible');
+  positionSeasonScatterTooltip(ev,target);
+}
+function moveSeasonScatterTooltip(ev,target){if(document.getElementById('seasonScatterTooltip')?.classList.contains('visible'))positionSeasonScatterTooltip(ev,target)}
+function hideSeasonScatterTooltip(){document.getElementById('seasonScatterTooltip')?.classList.remove('visible')}
 function renderSeasonCompetitionTable(rows){
   if(!window.seasonCompetitionBody)return;
   if(!rows.length){seasonCompetitionBody.innerHTML='<tr><td colspan="6" class="neutral">Ainda não existem eventos guardados.</td></tr>';return}
@@ -3078,30 +4129,87 @@ function renderSeasonCompetitionTable(rows){
 }
 function renderSeasonEventTable(rows){
   if(!window.seasonEventBody)return;
-  if(!rows.length){seasonEventBody.innerHTML='<tr><td colspan="6" class="neutral">Sem provas com dados na época.</td></tr>';return}
-  rows.sort((a,b)=>b.total-a.total||b.good-a.good||String(a.event).localeCompare(String(b.event),'pt'));
-  seasonEventBody.innerHTML=rows.slice(0,8).map(b=>`<tr><td>${esc(b.label)}</td><td>${b.total}</td><td>${b.athletes.size}</td><td>${b.good}</td><td>${seasonRateText(b)}</td><td>${seasonBestText(b)}</td></tr>`).join('');
+  const minValid=currentSeasonMetricFilters().minValid;
+  rows=rows.filter(bucket=>bucket.valid>=minValid);
+  if(!rows.length){seasonEventBody.innerHTML='<tr><td colspan="7" class="neutral">Sem provas com dados na época.</td></tr>';if(window.seasonEventChart)seasonEventChart.innerHTML='';return}
+  const eventIndex=name=>{const i=EVENTS.indexOf(normalizeEventName(name));return i<0?999:i};
+  rows.sort((a,b)=>eventIndex(a.event)-eventIndex(b.event)||String(a.event).localeCompare(String(b.event),'pt'));
+  seasonEventBody.innerHTML=rows.map(b=>{
+    const rowId=seasonMetricEventDomId(b.label);
+    return `<tr class="seasonMetricEventRow" role="button" tabindex="0" aria-expanded="false" onclick="toggleSeasonMetricEvent('${escAttr(rowId)}',this)" onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();toggleSeasonMetricEvent('${escAttr(rowId)}',this)}"><td>${esc(b.label)}</td><td>${b.athletes.size}</td><td>${b.valid}</td><td class="rateCell"><b>${seasonRateText(b)}</b><div class="rateTrack"><i style="width:${seasonRateNumber(b).toFixed(1)}%"></i></div></td><td>${seasonAverageText(b)}</td><td class="rateCell"><b>${b.bad} (${pctText(b.bad,b.valid)})</b><div class="rateTrack badRate"><i style="width:${metricPct(b.bad,b.valid).toFixed(1)}%"></i></div></td><td>${b.pending}</td></tr><tr id="${escAttr(rowId)}" class="seasonMetricEventDrop hidden"><td colspan="7"><div class="leaderboardDrop"><table class="metricsTable"><colgroup><col class="metricDetailAthlete"><col class="metricDetailGroup"><col class="metricDetailEvent"><col class="metricDetailDate"><col class="metricDetailReference"><col class="metricDetailFinal"><col class="metricDetailDiff"></colgroup><thead><tr><th>Atleta</th><th>Grupo</th><th>Evento</th><th>Data</th><th>Referência</th><th>Final ▲</th><th>Dif.</th></tr></thead><tbody>${renderSeasonMetricEventRows(b)}</tbody></table></div></td></tr>`;
+  }).join('');
+  renderSeasonEventChart(rows);
+}
+function seasonMetricEventDomId(eventName){return 'season-metric-event-'+String(eventName||'prova').replace(/[^a-zA-Z0-9_-]/g,'_')}
+function toggleSeasonMetricEvent(rowId,trigger){
+  const row=document.getElementById(rowId);
+  if(!row)return;
+  const willOpen=row.classList.contains('hidden');
+  row.classList.toggle('hidden');
+  if(trigger)trigger.setAttribute('aria-expanded',willOpen?'true':'false');
+}
+function renderSeasonMetricEventRows(bucket){
+  const bestByAthlete=new Map();
+  (bucket?.rows||[]).forEach(row=>{
+    const seconds=validFinalSeconds(row.event);
+    if(seconds==null)return;
+    const key=seasonAthleteKey(row.athlete);
+    const current=bestByAthlete.get(key);
+    const rowDate=String(row.competition?.competition?.dateStart||'');
+    const currentDate=String(current?.competition?.competition?.dateStart||'');
+    if(!current||seconds<current.seconds||(seconds===current.seconds&&rowDate>currentDate))bestByAthlete.set(key,{...row,seconds});
+  });
+  const rows=[...bestByAthlete.values()].sort((a,b)=>a.seconds-b.seconds||String(a.athlete?.name||'').localeCompare(String(b.athlete?.name||''),'pt'));
+  if(!rows.length)return '<tr><td colspan="7" class="neutral">Sem tempos finais válidos nesta prova.</td></tr>';
+  return rows.map(row=>{
+    const result=row.result||seasonResultState(row.event);
+    const gender=athleteGender(row.athlete)==='F'?'Feminino':'Masculino';
+    const group=`${gender} ${normalizeEscValue(row.athlete?.esc)}`;
+    const reference=row.event?.pb||row.event?.insc||'—';
+    const final=row.event?.final||'—';
+    const diff=result.diff==null?'—':formatDiff(result.diff);
+    return `<tr><td class="name">${esc(row.athlete?.name||'—')}</td><td>${esc(group)}</td><td>${esc(seasonCompetitionName(row.competition))}</td><td>${esc(seasonCompetitionDate(row.competition))}</td><td>${esc(reference)}</td><td class="timeCell">${final==='—'?'—':timeWithSplitsHtml(row.event,final)}</td><td class="${result.cls}">${diff}</td></tr>`;
+  }).join('');
 }
 function renderSeasonTeamTable(byTeam){
   if(!window.seasonTeamBody)return;
-  const order=['team','gender-F','gender-M','esc-A','esc-B','esc-C'];
+  const order=['team','group-F-A','group-M-A','group-F-B','group-M-B','group-F-C','group-M-C'];
   seasonTeamBody.innerHTML=order.map(key=>{
     const b=byTeam.get(key)||seasonBucket({label:key});
-    return `<tr><td>${esc(b.label)}</td><td>${b.total}</td><td>${b.good}</td><td>${seasonRateText(b)}</td><td>${seasonAverageText(b)}</td></tr>`;
+    return `<tr><td>${esc(b.label)}</td><td>${b.athletes.size}</td><td>${b.valid}</td><td class="rateCell"><b>${seasonRateText(b)}</b><div class="rateTrack"><i style="width:${seasonRateNumber(b).toFixed(1)}%"></i></div></td><td>${b.bad}</td><td>${seasonAverageText(b)}</td><td>${b.pending}</td></tr>`;
   }).join('');
+  renderSeasonTeamChart(byTeam);
+}
+function detailBarRows(rows,warning=false){
+  if(!rows.length)return '<div class="neutral">Sem dados suficientes.</div>';
+  return rows.map(b=>`<div class="detailBarRow"><span>${esc(b.label)}</span><div class="detailBarTrack"><i class="detailBarFill ${warning?'warning':''}" style="width:${seasonRateNumber(b).toFixed(1)}%"></i></div><strong>${seasonRateText(b)}</strong></div>`).join('');
+}
+function renderSeasonTeamChart(byTeam){
+  if(!window.seasonTeamChart)return;
+  const rows=['group-F-A','group-M-A','group-F-B','group-M-B','group-F-C','group-M-C'].map(key=>byTeam.get(key)).filter(Boolean);
+  seasonTeamChart.innerHTML=detailBarRows(rows);
+}
+function renderSeasonEventChart(rows){
+  if(!window.seasonEventChart)return;
+  const opportunities=[...rows].filter(b=>b.valid>=3).sort((a,b)=>seasonRateNumber(a)-seasonRateNumber(b)||b.valid-a.valid).slice(0,8);
+  seasonEventChart.innerHTML=`<div class="pctSmall">Maior margem de progressão · mínimo de 3 resultados válidos</div>${detailBarRows(opportunities,true)}`;
 }
 function renderSeasonHighlights(data){
   if(!window.seasonTopHighlights)return;
   const athletes=[...data.byAthlete.values()].filter(a=>a.total>0);
-  const mostImproved=[...athletes].sort((a,b)=>b.good-a.good||b.valid-a.valid||String(a.label).localeCompare(String(b.label),'pt'))[0];
-  const bestRate=[...athletes].filter(a=>a.valid>=3).sort((a,b)=>(b.good/b.valid)-(a.good/a.valid)||b.good-a.good)[0];
-  const needsWork=[...athletes].sort((a,b)=>b.pending-a.pending||b.bad-a.bad||String(a.label).localeCompare(String(b.label),'pt'))[0];
-  const status=data.global.total?`${data.global.good} melhorias em ${data.global.valid} provas válidas (${seasonRateText(data.global)})`:'Ainda sem resultados para analisar';
+  const bestRate=[...athletes].filter(a=>a.valid>=5).sort((a,b)=>seasonRateNumber(b)-seasonRateNumber(a)||b.valid-a.valid)[0];
+  const comps=seasonSortedCompetitions([...data.byCompetition.values()]).filter(b=>b.valid>0);
+  const windowSize=Math.min(3,Math.max(1,Math.floor(comps.length/2)));
+  const combinedRate=list=>{const valid=list.reduce((sum,b)=>sum+b.valid,0),good=list.reduce((sum,b)=>sum+b.good,0);return valid?good/valid*100:0};
+  const early=combinedRate(comps.slice(0,windowSize)),recent=combinedRate(comps.slice(-windowSize)),change=recent-early;
+  const opportunities=[...data.byEvent.values()].filter(b=>b.valid>=5).sort((a,b)=>seasonRateNumber(a)-seasonRateNumber(b)||b.valid-a.valid);
+  const opportunity=opportunities[0];
+  const coverage=seasonCompletionNumber(data.global);
   seasonTopHighlights.innerHTML=[
-    ['Estado da época',status,'positive'],
-    ['Melhor melhoria',seasonBestLongText(data.global),'positive'],
-    ['Atleta mais consistente',bestRate?`${esc(bestRate.label)} · ${pctText(bestRate.good,bestRate.valid)} em provas válidas`:mostImproved?`${esc(mostImproved.label)} · ${mostImproved.good} melhorias`:'—','positive'],
-    ['A rever',needsWork&&needsWork.pending?`${esc(needsWork.label)} · ${needsWork.pending} provas sem resultado`:'Sem alertas relevantes','warning']
+    ['Tendência recente',comps.length>1?`${change>=0?'+':''}${change.toFixed(1).replace('.',',')} pontos percentuais face ao início da época`:'É necessário mais um evento para comparar',change>=0?'positive':'warning'],
+    ['Cobertura dos dados',`${coverage.toFixed(1).replace('.',',')}% dos registos têm resultado e referência`,coverage>=85?'positive':'warning'],
+    ['Maior consistência',bestRate?`${esc(bestRate.label)} · ${seasonRateText(bestRate)} em ${bestRate.valid} provas válidas`:'Ainda sem amostra suficiente','positive'],
+    ['Maior oportunidade',opportunity?`${esc(opportunity.label)} · ${seasonRateText(opportunity)} em ${opportunity.valid} resultados válidos`:'Sem prova com amostra suficiente','warning']
   ].map(([title,text,cls])=>`<div class="highlightItem ${cls||''}"><b>${title}</b><span>${text}</span></div>`).join('');
 }
 function seasonEventLeaderboards(athleteBuckets,gender=''){
@@ -3191,9 +4299,11 @@ function relayNameHtml(row){
   return `<div class="relayNameCell"><b>${esc(row.name)}</b><button type="button" class="secondary relayBestBtn" onclick="relayUseBest(event,'${escAttr(row.key)}')">Melhor</button></div>`;
 }
 function relayStatusHtml(lineup){
-  const missing=lineup.filter(x=>!x||!Number.isFinite(x.seconds)).length;
-  if(!missing)return '<span class="relayComplete">Pronta</span>';
-  return `<span class="relayMissing">Faltam ${missing}</span>`;
+  const emptySlots=lineup.filter(leg=>!leg).length;
+  if(emptySlots)return `<span class="relayMissing">Faltam ${emptySlots}</span>`;
+  const missingTimes=lineup.filter(leg=>!Number.isFinite(leg.seconds)).length;
+  if(missingTimes)return '<span class="relayNoEstimate">Sem estimativa</span>';
+  return '<span class="relayComplete">Pronta</span>';
 }
 function relayTotal(lineup){
   return lineup.every(leg=>leg&&Number.isFinite(leg.seconds))?lineup.reduce((sum,leg)=>sum+leg.seconds,0):null;
@@ -3362,7 +4472,8 @@ function relayDrop(ev,rowKey,toIndex){
 }
 function renderSeasonIndividualTable(rows){
   if(!window.seasonIndividualBody||!window.seasonAthleteSelect||!window.seasonAthleteDetailBody)return;
-  const sorted=rows.filter(r=>r.total>0).sort((a,b)=>b.good-a.good||b.valid-a.valid||a.pending-b.pending||String(a.label).localeCompare(String(b.label),'pt'));
+  const minValid=currentSeasonMetricFilters().minValid;
+  const sorted=rows.filter(r=>r.total>0&&r.valid>=minValid).sort((a,b)=>b.good-a.good||b.valid-a.valid||a.pending-b.pending||String(a.label).localeCompare(String(b.label),'pt'));
   if(!sorted.length){
     seasonAthleteSelect.innerHTML='';
     seasonIndividualBody.innerHTML='<div class="empty">Sem dados individuais na época.</div>';
@@ -3535,6 +4646,26 @@ function importJSON(ev){const file=ev.target.files[0];if(!file)return;const read
 function esc(v){return String(v??'').replace(/[&<>'"]/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;',"'":'&#39;','"':'&quot;'}[c]))}
 
 
+function buildReportMasthead(title,subtitle,details=[]){
+  const header=document.createElement('header');
+  header.className='reportMasthead';
+  const activeLogo=window.appLogoImg && !appLogoImg.classList.contains('hidden') ? appLogoImg.src : (state.logoData||DEFAULT_LOGO_SRC);
+  const logo=activeLogo?`<img src="${escAttr(activeLogo)}" alt="Sport Lisboa e Benfica">`:'<span>SLB</span>';
+  const generated=new Date().toLocaleString('pt-PT',{day:'2-digit',month:'2-digit',year:'numeric',hour:'2-digit',minute:'2-digit'});
+  const detailHtml=details.filter(item=>item?.[1]).map(([label,value])=>`<b>${esc(label)}</b><span>${esc(value)}</span>`).join('');
+  header.innerHTML=`<div class="reportMastheadLogo">${logo}</div><div><h1>${esc(title)}</h1><p>${esc(subtitle)}</p>${detailHtml?`<div class="reportMastheadDetails">${detailHtml}</div>`:''}</div><div class="reportMastheadMeta"><b>Sport Lisboa e Benfica</b><span>Gerado em ${esc(generated)}</span></div>`;
+  return header;
+}
+function appendReportFootnote(print){
+  const footer=document.createElement('div');
+  footer.className='reportFootnote';
+  footer.textContent='Análise de Provas · Sport Lisboa e Benfica';
+  print.appendChild(footer);
+}
+function selectedOptionText(select,fallback){
+  return select?.selectedOptions?.[0]?.textContent?.trim()||fallback;
+}
+
 function cleanPrintClone(root,options={}){
   const revealHidden=options.revealHidden!==false;
   if(!root)return root;
@@ -3572,25 +4703,36 @@ function buildPrintReport(){
   renderResults();
   const print=document.getElementById('printReport');
   if(!print)return;
+  print.className='publicationReport resultsPublication';
   print.innerHTML='';
   const page=document.getElementById('resultsPage');
   if(!page)return;
-  const compCard=page.querySelector('section.card');
   const tableCard=document.getElementById('resultsTable')?.closest('section');
   const summary=page.querySelector('section.summary');
   const metrics=document.getElementById('metricsPanel');
-  [compCard,tableCard,summary,metrics].forEach(block=>{
+  const subtitle=[state.competition?.name||'Evento',formatCompetitionDate()||'Data por preencher'].filter(Boolean).join(' · ');
+  print.appendChild(buildReportMasthead('Relatório de Resultados',subtitle,[['Local',state.competition?.place||'Local por preencher'],['Resultados',state.competition?.link||'Link por preencher']]));
+  [tableCard,summary,metrics].forEach(block=>{
     if(block){
       const clone=block.cloneNode(true);
+      if(block===tableCard){
+        const heading=document.createElement('div');
+        heading.className='reportSectionTitle';
+        heading.innerHTML=`<h2>Resultados</h2><div class="reportContextBar"><span>${esc(selectedOptionText(window.filterEsc,'Escalão: todos'))}</span><span>${esc(selectedOptionText(window.filterEvent,'Prova: todas'))}</span></div>`;
+        clone.prepend(heading);
+      }
       cleanPrintClone(clone);
       print.appendChild(clone);
     }
   });
+  appendReportFootnote(print);
 }
 function buildSeasonMetricsPrintReport(){
   try{ syncActiveCompetition(true); }catch(e){ console.warn(e); }
+  renderSeasonMetrics();
   const print=document.getElementById('printReport');
   if(!print)return;
+  print.className='publicationReport seasonPublication';
   print.innerHTML='';
   const page=document.getElementById('seasonMetricsPage');
   if(!page)return;
@@ -3598,17 +4740,40 @@ function buildSeasonMetricsPrintReport(){
   clone.id='seasonMetricsPrintPage';
   clone.classList.remove('hidden');
   clone.classList.add('seasonMetricsPrint');
+  const filterLabels=seasonActiveFilterLabels();
+  if(filterLabels.length){
+    const context=document.createElement('div');
+    context.className='reportContextBar';
+    context.innerHTML=filterLabels.map(label=>`<span>${esc(label)}</span>`).join('');
+    clone.querySelector('[data-report-section="summary"]')?.appendChild(context);
+  }
+  const trendHead=clone.querySelector('.seasonChartHead');
+  if(trendHead){
+    const selection=document.createElement('div');
+    selection.className='reportSelection';
+    selection.textContent=`${selectedOptionText(window.seasonTrendAthleteSelect,'Atleta')} · ${selectedOptionText(window.seasonTrendEventSelect,'Prova')}`;
+    trendHead.appendChild(selection);
+  }
   cleanPrintClone(clone,{revealHidden:false});
+  print.appendChild(buildReportMasthead('Métricas da Época','Relatório completo da equipa'));
   print.appendChild(clone);
+  appendReportFootnote(print);
+}
+function seasonActiveFilterLabels(){
+  const f=currentSeasonMetricFilters(),labels=[];
+  if(f.from)labels.push(`Desde ${f.from}`);if(f.to)labels.push(`Até ${f.to}`);
+  if(f.gender)labels.push(f.gender==='F'?'Feminino':'Masculino');if(f.esc)labels.push(`Escalão ${f.esc}`);
+  if(f.course)labels.push(`Piscina ${f.course}`);if(f.event)labels.push(`Prova ${f.event}`);if(f.minValid)labels.push(`Mínimo ${f.minValid} válidas`);
+  return labels;
 }
 function exportResultsPDF(){
   if(window.seasonMetricsPage && !seasonMetricsPage.classList.contains('hidden'))buildSeasonMetricsPrintReport();
   else buildPrintReport();
-  setTimeout(()=>window.print(),50);
+  setTimeout(()=>window.print(),120);
 }
 
 // Button safety: keep onclick handlers available globally in all browsers.
-Object.assign(window,{safeBindIds,showPage,saveAndRender,syncCompetitionFromSetup,addDatabaseAthlete,removeDatabaseAthlete,updateDatabaseAthlete,toggleSelection,addEvent,removeEvent,updateEvent,commitTimeInput,commitOnEnter,commitRankInput,commitRankOnEnter,setResultOrder,switchResultCompetition,renderResultCompetitionSelect,exportJSON,importJSON,handleLogoUpload,removeLogo,handleFederationPdf,handleEntriesImportFile,confirmFederationImport,clearFederationPreview,handleLenexFile,confirmLenexImport,clearLenexPreview,renderSeasonMetrics,selectSeasonAthlete,selectSeasonAthleteProva,selectSeasonAthleteMeet,openSeasonAthleteMeetFromLeaderboard,toggleSeasonEventLeaderboard,relayUseBest,relayDragStart,relayDragOver,relayDragLeave,relayDrop,exportResultsPDF,saveCurrentCompetition,createCompetition,createCompetitionAndImportLenex,openCompetition,deleteCompetition,duplicateActiveCompetition,duplicateCompetitionById,createManualRestorePoint,restoreManualRestorePoint,clearAllData});
+Object.assign(window,{safeBindIds,showPage,saveAndRender,syncCompetitionFromSetup,addDatabaseAthlete,removeDatabaseAthlete,updateDatabaseAthlete,renderDatabase,selectDatabaseAthlete,editDatabaseAthlete,saveDatabaseAthlete,cancelDatabaseAthleteEdit,archiveDatabaseAthlete,openDatabaseAthleteMetrics,toggleSelection,addEvent,removeEvent,updateEvent,commitTimeInput,commitOnEnter,commitRankInput,commitRankOnEnter,setResultOrder,switchResultCompetition,renderResultCompetitionSelect,exportJSON,importJSON,handleLogoUpload,removeLogo,handleFederationPdf,handleEntriesImportFile,confirmFederationImport,clearFederationPreview,handleLenexFile,confirmLenexImport,clearLenexPreview,renderSeasonMetrics,clearSeasonMetricFilters,renderSeasonComparisonFromControls,showSeasonComparisonTooltip,moveSeasonComparisonTooltip,hideSeasonComparisonTooltip,changeSeasonTrendAthlete,changeSeasonTrendEvent,showSeasonTrendTooltip,moveSeasonTrendTooltip,hideSeasonTrendTooltip,openSeasonAthleteFromTrend,showSeasonScatterTooltip,moveSeasonScatterTooltip,hideSeasonScatterTooltip,toggleSeasonMetricEvent,selectSeasonAthlete,selectSeasonAthleteProva,selectSeasonAthleteMeet,openSeasonAthleteMeetFromLeaderboard,toggleSeasonEventLeaderboard,relayUseBest,relayDragStart,relayDragOver,relayDragLeave,relayDrop,exportResultsPDF,saveCurrentCompetition,createCompetition,createCompetitionAndImportLenex,openCompetition,deleteCompetition,duplicateActiveCompetition,duplicateCompetitionById,createManualRestorePoint,restoreManualRestorePoint,clearAllData});
 load();
 </script>
 </body>
